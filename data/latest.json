@@ -1,72 +1,141 @@
 {
-  "captured_at": "2026-11-28T17:48:39+00:00",
+  "captured_at": "2026-11-28T23:08:34+00:00",
   "events": [
     {
-      "Latitude": 43.04670469884637,
-      "Longitude": -88.1298326601265,
-      "OffTime": "Nov 28, 9:37 a.m.",
-      "ETR": "Nov 28, 12:30 p.m.",
-      "CrewStatus": "Specialized crew needed",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Nov 28, 11:40 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "brookfield",
-          "CityCusts": 23475,
-          "County": "waukesha",
-          "CountyCusts": 203917,
-          "Zip": "53045",
-          "ZipCusts": 11851,
-          "Region": "southeast wi",
-          "RegionCusts": 1075447
-        }
-      ]
-    },
-    {
-      "Latitude": 42.580580424017306,
-      "Longitude": -87.86912388850776,
-      "OffTime": "Nov 28, 11:27 a.m.",
-      "ETR": "Nov 28, 2:30 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Nov 28, 11:40 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "kenosha",
-          "CityCusts": 54314,
-          "County": "kenosha",
-          "CountyCusts": 80334,
-          "Zip": "53142",
-          "ZipCusts": 15164,
-          "Region": "southeast wi",
-          "RegionCusts": 1075447
-        }
-      ]
-    },
-    {
-      "Latitude": 46.53389824906306,
-      "Longitude": -89.28203871717518,
-      "OffTime": "Nov 28, 9:37 a.m.",
-      "ETR": "Nov 28, 12:30 p.m.",
+      "Latitude": 43.03052161834569,
+      "Longitude": -88.20966053182357,
+      "OffTime": "Nov 28, 1:24 p.m.",
+      "ETR": "Nov 28, 6:30 p.m.",
       "CrewStatus": "On site",
       "Cause": "We Energies overhead line problem",
-      "LastUpdated": "Nov 28, 11:40 a.m.",
+      "LastUpdated": "Nov 28, 5:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 156,
+          "City": "waukesha",
+          "CityCusts": 48478,
+          "County": "waukesha",
+          "CountyCusts": 203917,
+          "Zip": "53186",
+          "ZipCusts": 17774,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    },
+    {
+      "Latitude": 42.87795610625173,
+      "Longitude": -87.94001160808033,
+      "OffTime": "Nov 28, 4:47 p.m.",
+      "ETR": "Nov 28, 7:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Nov 28, 5:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 9,
+          "City": "oak creek",
+          "CityCusts": 19961,
+          "County": "milwaukee",
+          "CountyCusts": 479751,
+          "Zip": "53154",
+          "ZipCusts": 19953,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    },
+    {
+      "Latitude": 43.45020826655604,
+      "Longitude": -88.08552294120568,
+      "OffTime": "Nov 28, 3:17 p.m.",
+      "ETR": "Nov 28, 6:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Third-party damage",
+      "LastUpdated": "Nov 28, 5:00 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "ewen",
-          "CityCusts": 236,
-          "County": "ontonagon",
-          "CountyCusts": 1709,
-          "Zip": "49925",
-          "ZipCusts": 237,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41491
+          "City": "west bend",
+          "CityCusts": 26121,
+          "County": "washington",
+          "CountyCusts": 61734,
+          "Zip": "53090",
+          "ZipCusts": 10555,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    },
+    {
+      "Latitude": 42.87793962137821,
+      "Longitude": -87.94074678909415,
+      "OffTime": "Nov 28, 4:47 p.m.",
+      "ETR": "Nov 28, 7:30 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Nov 28, 5:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 16,
+          "City": "oak creek",
+          "CityCusts": 19961,
+          "County": "milwaukee",
+          "CountyCusts": 479751,
+          "Zip": "53154",
+          "ZipCusts": 19953,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    },
+    {
+      "Latitude": 42.813754801712825,
+      "Longitude": -88.46529697595855,
+      "OffTime": "Nov 28, 1:59 p.m.",
+      "ETR": "Nov 28, 11:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Nov 28, 5:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "east troy",
+          "CityCusts": 6275,
+          "County": "walworth",
+          "CountyCusts": 24264,
+          "Zip": "53120",
+          "ZipCusts": 6267,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    },
+    {
+      "Latitude": 42.92166436315394,
+      "Longitude": -88.83689331164996,
+      "OffTime": "Nov 28, 4:46 p.m.",
+      "ETR": "Nov 28, 7:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Nov 28, 5:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 8,
+          "City": "fort atkinson",
+          "CityCusts": 10690,
+          "County": "jefferson",
+          "CountyCusts": 35290,
+          "Zip": "53538",
+          "ZipCusts": 10698,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
         }
       ]
     }
