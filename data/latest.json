@@ -1,4 +1,51 @@
 {
-  "captured_at": "2026-11-29T12:36:38+00:00",
-  "events": []
+  "captured_at": "2026-11-29T20:53:11+00:00",
+  "events": [
+    {
+      "Latitude": 42.833199880707426,
+      "Longitude": -87.86472834727128,
+      "OffTime": "Nov 29, 9:48 a.m.",
+      "ETR": "Nov 29, 5:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Nov 29, 2:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "racine",
+          "CityCusts": 59028,
+          "County": "racine",
+          "CountyCusts": 102836,
+          "Zip": "53402",
+          "ZipCusts": 15986,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    },
+    {
+      "Latitude": 43.107032207290814,
+      "Longitude": -87.94730206038342,
+      "OffTime": "Nov 29, 2:37 p.m.",
+      "ETR": "Nov 29, 5:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Nov 29, 2:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 10,
+          "City": "milwaukee",
+          "CityCusts": 351782,
+          "County": "milwaukee",
+          "CountyCusts": 479751,
+          "Zip": "53209",
+          "ZipCusts": 23939,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    }
+  ]
 }
