@@ -1,4 +1,129 @@
 {
-  "captured_at": "2026-11-30T11:58:36+00:00",
-  "events": []
+  "captured_at": "2026-12-01T01:13:54+00:00",
+  "events": [
+    {
+      "Latitude": 43.119467977667824,
+      "Longitude": -88.10491259799814,
+      "OffTime": "Nov 30, 6:45 p.m.",
+      "ETR": "Nov 30, 9:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Nov 30, 7:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 404,
+          "City": "menomonee falls",
+          "CityCusts": 6054,
+          "County": "waukesha",
+          "CountyCusts": 203917,
+          "Zip": "53051",
+          "ZipCusts": 21611,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        },
+        {
+          "AffectedCusts": 133,
+          "City": "milwaukee",
+          "CityCusts": 351782,
+          "County": "milwaukee",
+          "CountyCusts": 479751,
+          "Zip": "53225",
+          "ZipCusts": 12022,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        },
+        {
+          "AffectedCusts": 1,
+          "City": "menomonee falls",
+          "CityCusts": 6054,
+          "County": "ozaukee",
+          "CountyCusts": 42850,
+          "Zip": "53051",
+          "ZipCusts": 21611,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        },
+        {
+          "AffectedCusts": 1,
+          "City": "menomonee falls",
+          "CityCusts": 6054,
+          "County": "waukesha",
+          "CountyCusts": 203917,
+          "Zip": "53209",
+          "ZipCusts": 23939,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        },
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351782,
+          "County": "milwaukee",
+          "CountyCusts": 479751,
+          "Zip": "53224",
+          "ZipCusts": 9511,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        },
+        {
+          "AffectedCusts": 1084,
+          "City": "menomonee fls",
+          "CityCusts": 15573,
+          "County": "waukesha",
+          "CountyCusts": 203917,
+          "Zip": "53051",
+          "ZipCusts": 21611,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    },
+    {
+      "Latitude": 43.125397743471886,
+      "Longitude": -88.09630615789337,
+      "OffTime": "Nov 30, 7:00 p.m.",
+      "ETR": "Nov 30, 10:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Nov 30, 7:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "menomonee fls",
+          "CityCusts": 15573,
+          "County": "waukesha",
+          "CountyCusts": 203917,
+          "Zip": "53051",
+          "ZipCusts": 21611,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    },
+    {
+      "Latitude": 43.11813676742775,
+      "Longitude": -88.12296857127623,
+      "OffTime": "Nov 30, 7:00 p.m.",
+      "ETR": "Nov 30, 10:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Nov 30, 7:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "menomonee fls",
+          "CityCusts": 15573,
+          "County": "waukesha",
+          "CountyCusts": 203917,
+          "Zip": "53051",
+          "ZipCusts": 21611,
+          "Region": "southeast wi",
+          "RegionCusts": 1075447
+        }
+      ]
+    }
+  ]
 }
