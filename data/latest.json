@@ -1,129 +1,60 @@
 {
-  "captured_at": "2026-12-01T17:23:55+00:00",
+  "captured_at": "2026-12-02T14:32:13+00:00",
   "events": [
     {
-      "Latitude": 43.0996661387369,
-      "Longitude": -87.94477484300202,
-      "OffTime": "Dec 1, 10:40 a.m.",
-      "ETR": "Dec 1, 1:30 p.m.",
-      "CrewStatus": "On site",
+      "Latitude": 43.04181039130964,
+      "Longitude": -88.01465694819252,
+      "OffTime": "Dec 2, 8:27 a.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 1, 11:20 a.m.",
+      "LastUpdated": "Dec 2, 8:30 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351794,
+          "AffectedCusts": 7,
+          "City": "wauwatosa",
+          "CityCusts": 10661,
           "County": "milwaukee",
-          "CountyCusts": 479765,
-          "Zip": "53209",
-          "ZipCusts": 23940,
-          "Region": "southeast wi",
-          "RegionCusts": 1075543
-        }
-      ]
-    },
-    {
-      "Latitude": 43.038100167889,
-      "Longitude": -88.01609257747673,
-      "OffTime": "Dec 1, 8:40 a.m.",
-      "ETR": "Dec 1, 1:00 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "We Energies fuse problem",
-      "LastUpdated": "Dec 1, 11:20 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 17,
-          "City": "milwaukee",
-          "CityCusts": 351794,
-          "County": "milwaukee",
-          "CountyCusts": 479765,
+          "CountyCusts": 479673,
           "Zip": "53213",
-          "ZipCusts": 13874,
+          "ZipCusts": 13872,
           "Region": "southeast wi",
-          "RegionCusts": 1075543
+          "RegionCusts": 1075488
         },
         {
-          "AffectedCusts": 38,
-          "City": "wauwatosa",
-          "CityCusts": 10662,
+          "AffectedCusts": 12,
+          "City": "milwaukee",
+          "CityCusts": 351709,
           "County": "milwaukee",
-          "CountyCusts": 479765,
+          "CountyCusts": 479673,
           "Zip": "53213",
-          "ZipCusts": 13874,
+          "ZipCusts": 13872,
           "Region": "southeast wi",
-          "RegionCusts": 1075543
+          "RegionCusts": 1075488
         }
       ]
     },
     {
-      "Latitude": 43.101419127306734,
-      "Longitude": -88.69654307128748,
-      "OffTime": "Dec 1, 11:05 a.m.",
-      "ETR": "Dec 1, 2:00 p.m.",
-      "CrewStatus": "On the way",
+      "Latitude": 43.51854595773589,
+      "Longitude": -88.23386430974666,
+      "OffTime": "Dec 2, 7:32 a.m.",
+      "ETR": "Dec 2, 10:30 a.m.",
+      "CrewStatus": "On site",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 1, 11:20 a.m.",
+      "LastUpdated": "Dec 2, 8:30 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "watertown",
-          "CityCusts": 16272,
-          "County": "jefferson",
-          "CountyCusts": 35291,
-          "Zip": "53094",
-          "ZipCusts": 10276,
+          "AffectedCusts": 8,
+          "City": "kewaskum",
+          "CityCusts": 4422,
+          "County": "washington",
+          "CountyCusts": 61734,
+          "Zip": "53040",
+          "ZipCusts": 4428,
           "Region": "southeast wi",
-          "RegionCusts": 1075543
-        }
-      ]
-    },
-    {
-      "Latitude": 44.32680499896458,
-      "Longitude": -88.95113526284375,
-      "OffTime": "Dec 1, 10:36 a.m.",
-      "ETR": "Dec 1, 1:30 p.m.",
-      "CrewStatus": "Specialized crew needed",
-      "Cause": "Squirrel contact with equipment",
-      "LastUpdated": "Dec 1, 11:20 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "weyauwega",
-          "CityCusts": 2750,
-          "County": "waupaca",
-          "CountyCusts": 8944,
-          "Zip": "54983",
-          "ZipCusts": 2750,
-          "Region": "fox valley wi",
-          "RegionCusts": 143853
-        }
-      ]
-    },
-    {
-      "Latitude": 42.69137995920364,
-      "Longitude": -87.99179684865007,
-      "OffTime": "Dec 1, 10:59 a.m.",
-      "ETR": "Dec 1, 2:00 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 1, 11:20 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "union grove",
-          "CityCusts": 5256,
-          "County": "racine",
-          "CountyCusts": 102844,
-          "Zip": "53182",
-          "ZipCusts": 5256,
-          "Region": "southeast wi",
-          "RegionCusts": 1075543
+          "RegionCusts": 1075488
         }
       ]
     }
