@@ -1,49 +1,37 @@
 {
-  "captured_at": "2026-12-03T16:51:30+00:00",
+  "captured_at": "2026-12-04T09:03:30+00:00",
   "events": [
     {
-      "Latitude": 42.96218445599158,
-      "Longitude": -87.92185229130698,
-      "OffTime": "Dec 3, 9:40 a.m.",
-      "ETR": "Dec 3, 12:30 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Underground cable problem",
-      "LastUpdated": "Dec 3, 10:50 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 4,
-          "City": "milwaukee",
-          "CityCusts": 351562,
-          "County": "milwaukee",
-          "CountyCusts": 479485,
-          "Zip": "53221",
-          "ZipCusts": 18431,
-          "Region": "southeast wi",
-          "RegionCusts": 1075184
-        }
-      ]
-    },
-    {
-      "Latitude": 44.260982280955524,
-      "Longitude": -88.37892496356012,
-      "OffTime": "Dec 3, 9:35 a.m.",
-      "ETR": "Dec 3, 12:30 p.m.",
-      "CrewStatus": "On site",
+      "Latitude": 45.947918033686506,
+      "Longitude": -88.21860373853164,
+      "OffTime": "Dec 3, 10:07 p.m.",
+      "ETR": "Dec 4, 9:00 a.m.",
+      "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 3, 10:50 a.m.",
+      "LastUpdated": "Dec 4, 3:00 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "appleton",
-          "CityCusts": 63147,
-          "County": "outagamie",
-          "CountyCusts": 80435,
-          "Zip": "54915",
-          "ZipCusts": 20164,
-          "Region": "fox valley wi",
-          "RegionCusts": 143804
+          "City": "mastodon",
+          "CityCusts": 2,
+          "County": "iron",
+          "CountyCusts": 4289,
+          "Zip": "49902",
+          "ZipCusts": 146,
+          "Region": "upper peninsula mi",
+          "RegionCusts": 41497
+        },
+        {
+          "AffectedCusts": 6,
+          "City": "crystal falls",
+          "CityCusts": 2035,
+          "County": "iron",
+          "CountyCusts": 4289,
+          "Zip": "49920",
+          "ZipCusts": 2038,
+          "Region": "upper peninsula mi",
+          "RegionCusts": 41497
         }
       ]
     }
