@@ -1,37 +1,175 @@
 {
-  "captured_at": "2026-12-04T09:03:30+00:00",
+  "captured_at": "2026-12-04T17:54:22+00:00",
   "events": [
     {
-      "Latitude": 45.947918033686506,
-      "Longitude": -88.21860373853164,
-      "OffTime": "Dec 3, 10:07 p.m.",
-      "ETR": "Dec 4, 9:00 a.m.",
+      "Latitude": 42.96025420293563,
+      "Longitude": -88.31868632001718,
+      "OffTime": "Dec 4, 10:29 a.m.",
+      "ETR": "Dec 4, 1:30 p.m.",
       "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 4, 3:00 a.m.",
+      "LastUpdated": "Dec 4, 11:50 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "mastodon",
-          "CityCusts": 2,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49902",
-          "ZipCusts": 146,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41497
+          "City": "waukesha",
+          "CityCusts": 48439,
+          "County": "waukesha",
+          "CountyCusts": 203857,
+          "Zip": "53189",
+          "ZipCusts": 12980,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 43.095989127919154,
+      "Longitude": -88.03136982109352,
+      "OffTime": "Dec 4, 9:42 a.m.",
+      "ETR": "Dec 4, 12:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 4, 11:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 3,
+          "City": "wauwatosa",
+          "CityCusts": 10657,
+          "County": "milwaukee",
+          "CountyCusts": 479370,
+          "Zip": "53222",
+          "ZipCusts": 13585,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
         },
         {
           "AffectedCusts": 6,
-          "City": "crystal falls",
-          "CityCusts": 2035,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49920",
-          "ZipCusts": 2038,
+          "City": "milwaukee",
+          "CityCusts": 351450,
+          "County": "milwaukee",
+          "CountyCusts": 479370,
+          "Zip": "53222",
+          "ZipCusts": 13585,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 42.949003232305195,
+      "Longitude": -88.00765688810658,
+      "OffTime": "Dec 4, 8:37 a.m.",
+      "ETR": "Dec 4, 2:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 4, 11:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "greendale",
+          "CityCusts": 7124,
+          "County": "milwaukee",
+          "CountyCusts": 479370,
+          "Zip": "53129",
+          "ZipCusts": 7123,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 45.62323646179033,
+      "Longitude": -87.43967395531163,
+      "OffTime": "Dec 4, 11:13 a.m.",
+      "ETR": "Dec 4, 2:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 4, 11:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 8,
+          "City": "carney",
+          "CityCusts": 311,
+          "County": "menominee",
+          "CountyCusts": 3010,
+          "Zip": "49812",
+          "ZipCusts": 315,
           "Region": "upper peninsula mi",
-          "RegionCusts": 41497
+          "RegionCusts": 41496
+        }
+      ]
+    },
+    {
+      "Latitude": 42.92276869687527,
+      "Longitude": -88.14695246262616,
+      "OffTime": "Dec 4, 9:43 a.m.",
+      "ETR": "Dec 4, 1:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 4, 11:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 96,
+          "City": "muskego",
+          "CityCusts": 12260,
+          "County": "waukesha",
+          "CountyCusts": 203857,
+          "Zip": "53150",
+          "ZipCusts": 12260,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 42.97657781535662,
+      "Longitude": -87.95368901404454,
+      "OffTime": "Dec 4, 11:44 a.m.",
+      "ETR": "Dec 4, 2:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 4, 11:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 41,
+          "City": "milwaukee",
+          "CityCusts": 351450,
+          "County": "milwaukee",
+          "CountyCusts": 479370,
+          "Zip": "53221",
+          "ZipCusts": 18426,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 42.936628580883905,
+      "Longitude": -88.16902586788021,
+      "OffTime": "Dec 4, 9:51 a.m.",
+      "ETR": "Dec 4, 12:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 4, 11:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "new berlin",
+          "CityCusts": 20455,
+          "County": "waukesha",
+          "CountyCusts": 203857,
+          "Zip": "53146",
+          "ZipCusts": 3697,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
         }
       ]
     }
