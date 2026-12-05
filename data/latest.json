@@ -1,93 +1,47 @@
 {
-  "captured_at": "2026-12-05T08:09:54+00:00",
+  "captured_at": "2026-12-05T17:08:42+00:00",
   "events": [
     {
-      "Latitude": 42.96295541490222,
-      "Longitude": -87.85079267137823,
-      "OffTime": "Dec 4, 7:45 p.m.",
-      "ETR": "Dec 5, 5:00 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Underground cable problem",
-      "LastUpdated": "Dec 5, 2:00 a.m.",
+      "Latitude": 44.28935887663855,
+      "Longitude": -88.79988398799213,
+      "OffTime": "Dec 5, 10:12 a.m.",
+      "ETR": "Dec 5, 1:00 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 5, 11:00 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 72,
-          "City": "cudahy",
-          "CityCusts": 9859,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53110",
-          "ZipCusts": 9858,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
+          "AffectedCusts": 9,
+          "City": "fremont",
+          "CityCusts": 3212,
+          "County": "waupaca",
+          "CountyCusts": 8943,
+          "Zip": "54940",
+          "ZipCusts": 3211,
+          "Region": "fox valley wi",
+          "RegionCusts": 143812
         }
       ]
     },
     {
-      "Latitude": 43.0727507882222,
-      "Longitude": -88.49166119806243,
-      "OffTime": "Dec 4, 11:01 p.m.",
-      "ETR": "Dec 5, 2:30 a.m.",
+      "Latitude": 42.99658928973183,
+      "Longitude": -88.08107277753828,
+      "OffTime": "Dec 5, 8:50 a.m.",
+      "ETR": "Dec 5, 5:00 p.m.",
       "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 5, 2:00 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "oconomowoc",
-          "CityCusts": 8565,
-          "County": "waukesha",
-          "CountyCusts": 203857,
-          "Zip": "53066",
-          "ZipCusts": 8897,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 43.200639934770116,
-      "Longitude": -88.25655426235926,
-      "OffTime": "Dec 4, 11:43 p.m.",
-      "ETR": "Dec 5, 2:30 a.m.",
-      "CrewStatus": "On site",
       "Cause": "Tree contact with utility equipment",
-      "LastUpdated": "Dec 5, 2:00 a.m.",
+      "LastUpdated": "Dec 5, 11:00 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 45,
-          "City": "colgate",
-          "CityCusts": 2598,
-          "County": "washington",
-          "CountyCusts": 61730,
-          "Zip": "53017",
-          "ZipCusts": 2609,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 43.06985504808183,
-      "Longitude": -88.48166809901274,
-      "OffTime": "Dec 4, 11:01 p.m.",
-      "ETR": "Dec 5, 2:30 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 5, 2:00 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 21,
-          "City": "oconomowoc",
-          "CityCusts": 8565,
+          "AffectedCusts": 3,
+          "City": "new berlin",
+          "CityCusts": 20455,
           "County": "waukesha",
           "CountyCusts": 203857,
-          "Zip": "53066",
-          "ZipCusts": 8897,
+          "Zip": "53151",
+          "ZipCusts": 16746,
           "Region": "southeast wi",
           "RegionCusts": 1075016
         }
