@@ -1,129 +1,95 @@
 {
-  "captured_at": "2026-12-05T00:23:13+00:00",
+  "captured_at": "2026-12-05T08:09:54+00:00",
   "events": [
     {
-      "Latitude": 43.0773767620709,
-      "Longitude": -87.9470090099892,
-      "OffTime": "Dec 4, 5:46 p.m.",
-      "ETR": "Dec 4, 8:30 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 4, 6:20 p.m.",
+      "Latitude": 42.96295541490222,
+      "Longitude": -87.85079267137823,
+      "OffTime": "Dec 4, 7:45 p.m.",
+      "ETR": "Dec 5, 5:00 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 5, 2:00 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351450,
+          "AffectedCusts": 72,
+          "City": "cudahy",
+          "CityCusts": 9859,
           "County": "milwaukee",
           "CountyCusts": 479370,
-          "Zip": "53216",
-          "ZipCusts": 14785,
+          "Zip": "53110",
+          "ZipCusts": 9858,
           "Region": "southeast wi",
           "RegionCusts": 1075016
         }
       ]
     },
     {
-      "Latitude": 43.04674180961937,
-      "Longitude": -87.95573423589423,
-      "OffTime": "Dec 4, 6:10 p.m.",
-      "ETR": "Dec 4, 9:00 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 4, 6:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351450,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53208",
-          "ZipCusts": 15414,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 43.07736636830079,
-      "Longitude": -87.94622935085889,
-      "OffTime": "Dec 4, 5:12 p.m.",
-      "ETR": "Dec 4, 8:00 p.m.",
+      "Latitude": 43.0727507882222,
+      "Longitude": -88.49166119806243,
+      "OffTime": "Dec 4, 11:01 p.m.",
+      "ETR": "Dec 5, 2:30 a.m.",
       "CrewStatus": "Assigned",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 4, 6:20 p.m.",
+      "LastUpdated": "Dec 5, 2:00 a.m.",
       "IsGlobal": false,
       "Slices": [
-        {
-          "AffectedCusts": 10,
-          "City": "milwaukee",
-          "CityCusts": 351450,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53206",
-          "ZipCusts": 10726,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 42.9705952514056,
-      "Longitude": -87.87050293886837,
-      "OffTime": "Dec 4, 2:33 p.m.",
-      "ETR": "Dec 4, 7:00 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 4, 6:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 3,
-          "City": "milwaukee",
-          "CityCusts": 351450,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53235",
-          "ZipCusts": 5887,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        },
         {
           "AffectedCusts": 1,
-          "City": "saint francis",
-          "CityCusts": 4964,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53235",
-          "ZipCusts": 5887,
+          "City": "oconomowoc",
+          "CityCusts": 8565,
+          "County": "waukesha",
+          "CountyCusts": 203857,
+          "Zip": "53066",
+          "ZipCusts": 8897,
           "Region": "southeast wi",
           "RegionCusts": 1075016
         }
       ]
     },
     {
-      "Latitude": 45.85562766225975,
-      "Longitude": -88.06237135778818,
-      "OffTime": "Dec 4, 12:54 p.m.",
-      "ETR": "Dec 4, 7:00 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Transformer problem",
-      "LastUpdated": "Dec 4, 6:20 p.m.",
+      "Latitude": 43.200639934770116,
+      "Longitude": -88.25655426235926,
+      "OffTime": "Dec 4, 11:43 p.m.",
+      "ETR": "Dec 5, 2:30 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 5, 2:00 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 3,
-          "City": "iron mountain",
-          "CityCusts": 7099,
-          "County": "dickinson",
-          "CountyCusts": 14102,
-          "Zip": "49801",
-          "ZipCusts": 7102,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
+          "AffectedCusts": 45,
+          "City": "colgate",
+          "CityCusts": 2598,
+          "County": "washington",
+          "CountyCusts": 61730,
+          "Zip": "53017",
+          "ZipCusts": 2609,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 43.06985504808183,
+      "Longitude": -88.48166809901274,
+      "OffTime": "Dec 4, 11:01 p.m.",
+      "ETR": "Dec 5, 2:30 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 5, 2:00 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 21,
+          "City": "oconomowoc",
+          "CityCusts": 8565,
+          "County": "waukesha",
+          "CountyCusts": 203857,
+          "Zip": "53066",
+          "ZipCusts": 8897,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
         }
       ]
     }
