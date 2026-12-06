@@ -1,4 +1,143 @@
 {
-  "captured_at": "2026-12-06T12:48:02+00:00",
-  "events": []
+  "captured_at": "2026-12-06T21:00:56+00:00",
+  "events": [
+    {
+      "Latitude": 42.79206481587963,
+      "Longitude": -87.91495453909457,
+      "OffTime": "Dec 6, 2:38 p.m.",
+      "ETR": "Dec 6, 5:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 6, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "franksville",
+          "CityCusts": 3947,
+          "County": "racine",
+          "CountyCusts": 102830,
+          "Zip": "53126",
+          "ZipCusts": 4029,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 43.02438109536029,
+      "Longitude": -87.98699221761444,
+      "OffTime": "Dec 6, 1:00 p.m.",
+      "ETR": "Dec 6, 4:00 p.m.",
+      "CrewStatus": "Specialized crew needed",
+      "Cause": "Pole equipment problem",
+      "LastUpdated": "Dec 6, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 27,
+          "City": "milwaukee",
+          "CityCusts": 351450,
+          "County": "milwaukee",
+          "CountyCusts": 479370,
+          "Zip": "53214",
+          "ZipCusts": 19757,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 42.63995084072842,
+      "Longitude": -87.81896164932418,
+      "OffTime": "Dec 6, 2:45 p.m.",
+      "ETR": "Dec 6, 5:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 6, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 9,
+          "City": "kenosha",
+          "CityCusts": 54292,
+          "County": "kenosha",
+          "CountyCusts": 80344,
+          "Zip": "53140",
+          "ZipCusts": 14858,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 44.2087676807931,
+      "Longitude": -88.39321778038985,
+      "OffTime": "Dec 6, 1:39 p.m.",
+      "ETR": "Dec 6, 4:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "We Energies overhead line problem",
+      "LastUpdated": "Dec 6, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 10,
+          "City": "menasha",
+          "CityCusts": 4823,
+          "County": "calumet",
+          "CountyCusts": 14511,
+          "Zip": "54952",
+          "ZipCusts": 4836,
+          "Region": "fox valley wi",
+          "RegionCusts": 143812
+        }
+      ]
+    },
+    {
+      "Latitude": 43.22139915629149,
+      "Longitude": -87.95774030941448,
+      "OffTime": "Dec 6, 1:04 p.m.",
+      "ETR": "Dec 6, 4:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 6, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 74,
+          "City": "mequon",
+          "CityCusts": 12371,
+          "County": "ozaukee",
+          "CountyCusts": 42860,
+          "Zip": "53092",
+          "ZipCusts": 11529,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    },
+    {
+      "Latitude": 42.68399783043816,
+      "Longitude": -87.99566714141403,
+      "OffTime": "Dec 6, 2:26 p.m.",
+      "ETR": "Dec 6, 5:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "We Energies overhead line problem",
+      "LastUpdated": "Dec 6, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 33,
+          "City": "union grove",
+          "CityCusts": 5259,
+          "County": "racine",
+          "CountyCusts": 102830,
+          "Zip": "53182",
+          "ZipCusts": 5259,
+          "Region": "southeast wi",
+          "RegionCusts": 1075016
+        }
+      ]
+    }
+  ]
 }
