@@ -1,493 +1,94 @@
 {
-  "captured_at": "2026-12-07T02:29:29+00:00",
+  "captured_at": "2026-12-07T11:56:32+00:00",
   "events": [
     {
-      "Latitude": 44.233986076799646,
-      "Longitude": -88.9270500267923,
-      "OffTime": "Dec 6, 7:58 p.m.",
-      "ETR": "Dec 6, 11:00 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 13,
-          "City": "weyauwega",
-          "CityCusts": 2750,
-          "County": "waushara",
-          "CountyCusts": 869,
-          "Zip": "54983",
-          "ZipCusts": 2750,
-          "Region": "fox valley wi",
-          "RegionCusts": 143812
-        }
-      ]
-    },
-    {
-      "Latitude": 46.097191869832976,
-      "Longitude": -88.35589540219925,
-      "OffTime": "Dec 6, 7:21 p.m.",
-      "ETR": "Dec 6, 10:00 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "alpha",
-          "CityCusts": 146,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49920",
-          "ZipCusts": 2038,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        },
-        {
-          "AffectedCusts": 1,
-          "City": "alpha",
-          "CityCusts": 146,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49901",
-          "ZipCusts": 1,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        },
-        {
-          "AffectedCusts": 3,
-          "City": "stambaugh",
-          "CityCusts": 21,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49964",
-          "ZipCusts": 17,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        },
-        {
-          "AffectedCusts": 8,
-          "City": "gaastra",
-          "CityCusts": 8,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49927",
-          "ZipCusts": 9,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        },
-        {
-          "AffectedCusts": 142,
-          "City": "alpha",
-          "CityCusts": 146,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49902",
-          "ZipCusts": 146,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        },
-        {
-          "AffectedCusts": 1,
-          "City": "mastodon",
-          "CityCusts": 2,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49902",
-          "ZipCusts": 146,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        },
-        {
-          "AffectedCusts": 1,
-          "City": "stambaugh",
-          "CityCusts": 21,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49927",
-          "ZipCusts": 9,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        },
-        {
-          "AffectedCusts": 664,
-          "City": "crystal falls",
-          "CityCusts": 2035,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49920",
-          "ZipCusts": 2038,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        }
-      ]
-    },
-    {
-      "Latitude": 43.625285896491526,
-      "Longitude": -87.74608384897394,
-      "OffTime": "Dec 6, 7:37 p.m.",
-      "ETR": "Dec 6, 10:30 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "oostburg",
-          "CityCusts": 2572,
-          "County": "sheboygan",
-          "CountyCusts": 14280,
-          "Zip": "53070",
-          "ZipCusts": 2570,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 42.93398105680163,
-      "Longitude": -87.94751465668392,
-      "OffTime": "Dec 6, 4:52 p.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "greenfield",
-          "CityCusts": 12583,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53221",
-          "ZipCusts": 18426,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        },
-        {
-          "AffectedCusts": 8,
-          "City": "milwaukee",
-          "CityCusts": 351450,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53221",
-          "ZipCusts": 18426,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 42.929904307115066,
-      "Longitude": -87.96317123233794,
-      "OffTime": "Dec 6, 4:17 p.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
+      "Latitude": 42.59230380159379,
+      "Longitude": -87.83453064962029,
+      "OffTime": "Dec 7, 2:06 a.m.",
+      "ETR": "Dec 7, 7:00 a.m.",
       "CrewStatus": "On site",
-      "Cause": "We Energies equipment problem",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 6,
-          "City": "greenfield",
-          "CityCusts": 12583,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53221",
-          "ZipCusts": 18426,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        },
-        {
-          "AffectedCusts": 9,
-          "City": "milwaukee",
-          "CityCusts": 351450,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53221",
-          "ZipCusts": 18426,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 45.95684413221727,
-      "Longitude": -88.13906481183565,
-      "OffTime": "Dec 6, 7:58 p.m.",
-      "ETR": "Not yet determined",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 2,
-          "City": "crystal falls",
-          "CityCusts": 2035,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49920",
-          "ZipCusts": 2038,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        }
-      ]
-    },
-    {
-      "Latitude": 42.94628386283241,
-      "Longitude": -88.15011920410079,
-      "OffTime": "Dec 6, 3:45 p.m.",
-      "ETR": "Dec 7, 12:00 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Tree contact with utility equipment",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
+      "Cause": "We Energies overhead line problem",
+      "LastUpdated": "Dec 7, 5:50 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 30,
-          "City": "new berlin",
-          "CityCusts": 20455,
-          "County": "waukesha",
-          "CountyCusts": 203857,
-          "Zip": "53146",
-          "ZipCusts": 3697,
+          "City": "kenosha",
+          "CityCusts": 54297,
+          "County": "kenosha",
+          "CountyCusts": 80351,
+          "Zip": "53140",
+          "ZipCusts": 14862,
           "Region": "southeast wi",
-          "RegionCusts": 1075016
+          "RegionCusts": 1075031
         }
       ]
     },
     {
-      "Latitude": 42.99448129536495,
-      "Longitude": -88.21654291395623,
-      "OffTime": "Dec 6, 5:24 p.m.",
-      "ETR": "Dec 7, 4:30 a.m.",
+      "Latitude": 42.938984016048614,
+      "Longitude": -87.97923115998657,
+      "OffTime": "Dec 7, 12:56 a.m.",
+      "ETR": "Dec 7, 6:00 a.m.",
       "CrewStatus": "On site",
-      "Cause": "Equipment damaged by wind",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
+      "Cause": "Tree contact with We Energies equipment",
+      "LastUpdated": "Dec 7, 5:50 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 5,
+          "AffectedCusts": 119,
+          "City": "greendale",
+          "CityCusts": 7126,
+          "County": "milwaukee",
+          "CountyCusts": 479325,
+          "Zip": "53129",
+          "ZipCusts": 7125,
+          "Region": "southeast wi",
+          "RegionCusts": 1075031
+        }
+      ]
+    },
+    {
+      "Latitude": 42.95956836737082,
+      "Longitude": -88.24793764272441,
+      "OffTime": "Dec 7, 1:58 a.m.",
+      "ETR": "Dec 7, 6:00 a.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 7, 5:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 11,
           "City": "waukesha",
-          "CityCusts": 48439,
+          "CityCusts": 48456,
           "County": "waukesha",
-          "CountyCusts": 203857,
+          "CountyCusts": 203887,
           "Zip": "53186",
-          "ZipCusts": 17758,
+          "ZipCusts": 17761,
           "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 43.63828899117866,
-      "Longitude": -88.04628968896937,
-      "OffTime": "Dec 6, 4:24 p.m.",
-      "ETR": "Dec 6, 10:00 p.m.",
-      "CrewStatus": "Specialized crew needed",
-      "Cause": "Tree contact with utility equipment",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "cascade",
-          "CityCusts": 760,
-          "County": "sheboygan",
-          "CountyCusts": 14280,
-          "Zip": "53011",
-          "ZipCusts": 759,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 43.064556753955806,
-      "Longitude": -87.96286443831413,
-      "OffTime": "Dec 6, 7:59 p.m.",
-      "ETR": "Dec 6, 11:00 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351450,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53210",
-          "ZipCusts": 12206,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 42.886872408163825,
-      "Longitude": -88.01463501259846,
-      "OffTime": "Dec 6, 4:16 p.m.",
-      "ETR": "Dec 7, 1:00 a.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Tree contact with utility equipment",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 56,
-          "City": "franklin",
-          "CityCusts": 17463,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53132",
-          "ZipCusts": 17464,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 45.95925740927905,
-      "Longitude": -88.13681462261371,
-      "OffTime": "Dec 6, 7:57 p.m.",
-      "ETR": "Not yet determined",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
+          "RegionCusts": 1075031
+        },
         {
           "AffectedCusts": 3,
-          "City": "crystal falls",
-          "CityCusts": 2035,
-          "County": "iron",
-          "CountyCusts": 4289,
-          "Zip": "49920",
-          "ZipCusts": 2038,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41496
-        }
-      ]
-    },
-    {
-      "Latitude": 43.04977969500514,
-      "Longitude": -88.1233926345923,
-      "OffTime": "Dec 6, 4:53 p.m.",
-      "ETR": "Dec 6, 11:30 p.m.",
-      "CrewStatus": "Specialized crew needed",
-      "Cause": "Tree contact with utility equipment",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 8,
-          "City": "brookfield",
-          "CityCusts": 23476,
+          "City": "waukesha",
+          "CityCusts": 48456,
           "County": "waukesha",
-          "CountyCusts": 203857,
-          "Zip": "53005",
-          "ZipCusts": 11568,
+          "CountyCusts": 203887,
+          "Zip": "53188",
+          "ZipCusts": 17778,
           "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 42.94097178898284,
-      "Longitude": -87.85749110657568,
-      "OffTime": "Dec 6, 6:23 p.m.",
-      "ETR": "Dec 6, 9:00 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
+          "RegionCusts": 1075031
+        },
         {
-          "AffectedCusts": 27,
-          "City": "cudahy",
-          "CityCusts": 9859,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53110",
-          "ZipCusts": 9858,
+          "AffectedCusts": 115,
+          "City": "waukesha",
+          "CityCusts": 48456,
+          "County": "waukesha",
+          "CountyCusts": 203887,
+          "Zip": "53189",
+          "ZipCusts": 12987,
           "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 43.597833705836884,
-      "Longitude": -88.111469270093,
-      "OffTime": "Dec 6, 5:59 p.m.",
-      "ETR": "Dec 6, 10:30 p.m.",
-      "CrewStatus": "Specialized crew needed",
-      "Cause": "Tree contact with utility equipment",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 3,
-          "City": "adell",
-          "CityCusts": 960,
-          "County": "sheboygan",
-          "CountyCusts": 14280,
-          "Zip": "53001",
-          "ZipCusts": 959,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 42.95831213918916,
-      "Longitude": -87.94441812738832,
-      "OffTime": "Dec 6, 7:33 p.m.",
-      "ETR": "Dec 6, 10:30 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351450,
-          "County": "milwaukee",
-          "CountyCusts": 479370,
-          "Zip": "53221",
-          "ZipCusts": 18426,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
-        }
-      ]
-    },
-    {
-      "Latitude": 42.718506834616434,
-      "Longitude": -87.79739193962821,
-      "OffTime": "Dec 6, 6:29 p.m.",
-      "ETR": "Dec 6, 9:30 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Equipment damaged by wind",
-      "LastUpdated": "Dec 6, 8:20 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 10,
-          "City": "racine",
-          "CityCusts": 58989,
-          "County": "racine",
-          "CountyCusts": 102830,
-          "Zip": "53403",
-          "ZipCusts": 14372,
-          "Region": "southeast wi",
-          "RegionCusts": 1075016
+          "RegionCusts": 1075031
         }
       ]
     }
