@@ -1,141 +1,26 @@
 {
-  "captured_at": "2026-12-08T01:07:57+00:00",
+  "captured_at": "2026-12-08T11:50:23+00:00",
   "events": [
     {
-      "Latitude": 42.9102695593682,
-      "Longitude": -87.96845121219067,
-      "OffTime": "Dec 7, 6:15 p.m.",
-      "ETR": "Dec 7, 9:00 p.m.",
-      "CrewStatus": "On site",
+      "Latitude": 42.88826286845613,
+      "Longitude": -87.87310594258054,
+      "OffTime": "Dec 8, 4:39 a.m.",
+      "ETR": "Dec 8, 7:30 a.m.",
+      "CrewStatus": "Specialized crew needed",
       "Cause": "Underground cable problem",
-      "LastUpdated": "Dec 7, 7:00 p.m.",
+      "LastUpdated": "Dec 8, 5:40 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 6,
-          "City": "franklin",
-          "CityCusts": 17463,
+          "AffectedCusts": 1,
+          "City": "oak creek",
+          "CityCusts": 19957,
           "County": "milwaukee",
-          "CountyCusts": 479325,
-          "Zip": "53132",
-          "ZipCusts": 17464,
+          "CountyCusts": 479366,
+          "Zip": "53154",
+          "ZipCusts": 19949,
           "Region": "southeast wi",
-          "RegionCusts": 1075031
-        }
-      ]
-    },
-    {
-      "Latitude": 43.07135960746433,
-      "Longitude": -87.96392010272005,
-      "OffTime": "Dec 7, 5:54 p.m.",
-      "ETR": "Dec 7, 8:30 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 7, 7:00 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351407,
-          "County": "milwaukee",
-          "CountyCusts": 479325,
-          "Zip": "53210",
-          "ZipCusts": 12199,
-          "Region": "southeast wi",
-          "RegionCusts": 1075031
-        }
-      ]
-    },
-    {
-      "Latitude": 43.1389440088891,
-      "Longitude": -88.23626683722034,
-      "OffTime": "Dec 7, 5:53 p.m.",
-      "ETR": "Dec 7, 8:30 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 7, 7:00 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "sussex",
-          "CityCusts": 9927,
-          "County": "waukesha",
-          "CountyCusts": 203887,
-          "Zip": "53089",
-          "ZipCusts": 10077,
-          "Region": "southeast wi",
-          "RegionCusts": 1075031
-        }
-      ]
-    },
-    {
-      "Latitude": 43.04621277024103,
-      "Longitude": -88.27581930072989,
-      "OffTime": "Dec 7, 4:10 p.m.",
-      "ETR": "Dec 7, 9:30 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Underground cable problem",
-      "LastUpdated": "Dec 7, 7:00 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "waukesha",
-          "CityCusts": 48456,
-          "County": "waukesha",
-          "CountyCusts": 203887,
-          "Zip": "53188",
-          "ZipCusts": 17778,
-          "Region": "southeast wi",
-          "RegionCusts": 1075031
-        }
-      ]
-    },
-    {
-      "Latitude": 42.72031849903123,
-      "Longitude": -87.79897654371722,
-      "OffTime": "Dec 7, 6:50 p.m.",
-      "ETR": "Dec 7, 9:30 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 7, 7:00 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "racine",
-          "CityCusts": 58986,
-          "County": "racine",
-          "CountyCusts": 102838,
-          "Zip": "53403",
-          "ZipCusts": 14370,
-          "Region": "southeast wi",
-          "RegionCusts": 1075031
-        }
-      ]
-    },
-    {
-      "Latitude": 43.026414518489325,
-      "Longitude": -87.98843537744335,
-      "OffTime": "Dec 7, 5:44 p.m.",
-      "ETR": "Dec 7, 8:30 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 7, 7:00 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351407,
-          "County": "milwaukee",
-          "CountyCusts": 479325,
-          "Zip": "53214",
-          "ZipCusts": 19754,
-          "Region": "southeast wi",
-          "RegionCusts": 1075031
+          "RegionCusts": 1075128
         }
       ]
     }
