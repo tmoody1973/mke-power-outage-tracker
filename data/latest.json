@@ -1,75 +1,87 @@
 {
-  "captured_at": "2026-12-07T11:56:32+00:00",
+  "captured_at": "2026-12-08T01:07:57+00:00",
   "events": [
     {
-      "Latitude": 42.59230380159379,
-      "Longitude": -87.83453064962029,
-      "OffTime": "Dec 7, 2:06 a.m.",
-      "ETR": "Dec 7, 7:00 a.m.",
+      "Latitude": 42.9102695593682,
+      "Longitude": -87.96845121219067,
+      "OffTime": "Dec 7, 6:15 p.m.",
+      "ETR": "Dec 7, 9:00 p.m.",
       "CrewStatus": "On site",
-      "Cause": "We Energies overhead line problem",
-      "LastUpdated": "Dec 7, 5:50 a.m.",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 7, 7:00 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 30,
-          "City": "kenosha",
-          "CityCusts": 54297,
-          "County": "kenosha",
-          "CountyCusts": 80351,
-          "Zip": "53140",
-          "ZipCusts": 14862,
-          "Region": "southeast wi",
-          "RegionCusts": 1075031
-        }
-      ]
-    },
-    {
-      "Latitude": 42.938984016048614,
-      "Longitude": -87.97923115998657,
-      "OffTime": "Dec 7, 12:56 a.m.",
-      "ETR": "Dec 7, 6:00 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Tree contact with We Energies equipment",
-      "LastUpdated": "Dec 7, 5:50 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 119,
-          "City": "greendale",
-          "CityCusts": 7126,
+          "AffectedCusts": 6,
+          "City": "franklin",
+          "CityCusts": 17463,
           "County": "milwaukee",
           "CountyCusts": 479325,
-          "Zip": "53129",
-          "ZipCusts": 7125,
+          "Zip": "53132",
+          "ZipCusts": 17464,
           "Region": "southeast wi",
           "RegionCusts": 1075031
         }
       ]
     },
     {
-      "Latitude": 42.95956836737082,
-      "Longitude": -88.24793764272441,
-      "OffTime": "Dec 7, 1:58 a.m.",
-      "ETR": "Dec 7, 6:00 a.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Tree contact with utility equipment",
-      "LastUpdated": "Dec 7, 5:50 a.m.",
+      "Latitude": 43.07135960746433,
+      "Longitude": -87.96392010272005,
+      "OffTime": "Dec 7, 5:54 p.m.",
+      "ETR": "Dec 7, 8:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 7, 7:00 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 11,
-          "City": "waukesha",
-          "CityCusts": 48456,
-          "County": "waukesha",
-          "CountyCusts": 203887,
-          "Zip": "53186",
-          "ZipCusts": 17761,
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351407,
+          "County": "milwaukee",
+          "CountyCusts": 479325,
+          "Zip": "53210",
+          "ZipCusts": 12199,
           "Region": "southeast wi",
           "RegionCusts": 1075031
-        },
+        }
+      ]
+    },
+    {
+      "Latitude": 43.1389440088891,
+      "Longitude": -88.23626683722034,
+      "OffTime": "Dec 7, 5:53 p.m.",
+      "ETR": "Dec 7, 8:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 7, 7:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
         {
-          "AffectedCusts": 3,
+          "AffectedCusts": 1,
+          "City": "sussex",
+          "CityCusts": 9927,
+          "County": "waukesha",
+          "CountyCusts": 203887,
+          "Zip": "53089",
+          "ZipCusts": 10077,
+          "Region": "southeast wi",
+          "RegionCusts": 1075031
+        }
+      ]
+    },
+    {
+      "Latitude": 43.04621277024103,
+      "Longitude": -88.27581930072989,
+      "OffTime": "Dec 7, 4:10 p.m.",
+      "ETR": "Dec 7, 9:30 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 7, 7:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
           "City": "waukesha",
           "CityCusts": 48456,
           "County": "waukesha",
@@ -78,15 +90,50 @@
           "ZipCusts": 17778,
           "Region": "southeast wi",
           "RegionCusts": 1075031
-        },
+        }
+      ]
+    },
+    {
+      "Latitude": 42.72031849903123,
+      "Longitude": -87.79897654371722,
+      "OffTime": "Dec 7, 6:50 p.m.",
+      "ETR": "Dec 7, 9:30 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 7, 7:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
         {
-          "AffectedCusts": 115,
-          "City": "waukesha",
-          "CityCusts": 48456,
-          "County": "waukesha",
-          "CountyCusts": 203887,
-          "Zip": "53189",
-          "ZipCusts": 12987,
+          "AffectedCusts": 1,
+          "City": "racine",
+          "CityCusts": 58986,
+          "County": "racine",
+          "CountyCusts": 102838,
+          "Zip": "53403",
+          "ZipCusts": 14370,
+          "Region": "southeast wi",
+          "RegionCusts": 1075031
+        }
+      ]
+    },
+    {
+      "Latitude": 43.026414518489325,
+      "Longitude": -87.98843537744335,
+      "OffTime": "Dec 7, 5:44 p.m.",
+      "ETR": "Dec 7, 8:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 7, 7:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351407,
+          "County": "milwaukee",
+          "CountyCusts": 479325,
+          "Zip": "53214",
+          "ZipCusts": 19754,
           "Region": "southeast wi",
           "RegionCusts": 1075031
         }
