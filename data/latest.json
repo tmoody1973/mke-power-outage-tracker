@@ -1,4 +1,28 @@
 {
-  "captured_at": "2026-12-09T07:22:46+00:00",
-  "events": []
+  "captured_at": "2026-12-09T22:37:56+00:00",
+  "events": [
+    {
+      "Latitude": 42.58599360979169,
+      "Longitude": -87.87509361251212,
+      "OffTime": "Dec 9, 3:58 p.m.",
+      "ETR": "Dec 9, 7:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 9, 4:30 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "kenosha",
+          "CityCusts": 54300,
+          "County": "kenosha",
+          "CountyCusts": 80353,
+          "Zip": "53144",
+          "ZipCusts": 14064,
+          "Region": "southeast wi",
+          "RegionCusts": 1075116
+        }
+      ]
+    }
+  ]
 }
