@@ -1,49 +1,118 @@
 {
-  "captured_at": "2026-12-11T03:59:59+00:00",
+  "captured_at": "2026-12-11T20:36:23+00:00",
   "events": [
     {
-      "Latitude": 43.11756963042267,
-      "Longitude": -87.9831571468923,
-      "OffTime": "Dec 10, 9:43 p.m.",
-      "ETR": "Dec 11, 12:30 a.m.",
+      "Latitude": 42.57316510827847,
+      "Longitude": -87.86702130033667,
+      "OffTime": "Dec 11, 1:14 p.m.",
+      "ETR": "Dec 11, 4:00 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 11, 2:30 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "kenosha",
+          "CityCusts": 54311,
+          "County": "kenosha",
+          "CountyCusts": 80380,
+          "Zip": "53142",
+          "ZipCusts": 15159,
+          "Region": "southeast wi",
+          "RegionCusts": 1075175
+        }
+      ]
+    },
+    {
+      "Latitude": 42.753008406379664,
+      "Longitude": -88.21258995670476,
+      "OffTime": "Dec 11, 12:26 p.m.",
+      "ETR": "Dec 11, 4:00 p.m.",
       "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 10, 9:50 p.m.",
+      "LastUpdated": "Dec 11, 2:30 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "waterford",
+          "CityCusts": 7634,
+          "County": "racine",
+          "CountyCusts": 102913,
+          "Zip": "53185",
+          "ZipCusts": 9935,
+          "Region": "southeast wi",
+          "RegionCusts": 1075175
+        }
+      ]
+    },
+    {
+      "Latitude": 42.983440024076266,
+      "Longitude": -88.10339931618952,
+      "OffTime": "Dec 11, 1:11 p.m.",
+      "ETR": "Dec 11, 4:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 11, 2:30 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 5,
+          "City": "new berlin",
+          "CityCusts": 20459,
+          "County": "waukesha",
+          "CountyCusts": 203940,
+          "Zip": "53151",
+          "ZipCusts": 16749,
+          "Region": "southeast wi",
+          "RegionCusts": 1075175
+        }
+      ]
+    },
+    {
+      "Latitude": 43.18354727483181,
+      "Longitude": -88.26203794920727,
+      "OffTime": "Dec 11, 7:29 a.m.",
+      "ETR": "Dec 11, 3:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 11, 2:30 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 3,
+          "City": "hartland",
+          "CityCusts": 11277,
+          "County": "waukesha",
+          "CountyCusts": 203940,
+          "Zip": "53029",
+          "ZipCusts": 11387,
+          "Region": "southeast wi",
+          "RegionCusts": 1075175
+        }
+      ]
+    },
+    {
+      "Latitude": 43.010057793054315,
+      "Longitude": -87.92840163878263,
+      "OffTime": "Dec 11, 2:06 p.m.",
+      "ETR": "Dec 11, 5:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 11, 2:30 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
           "City": "milwaukee",
-          "CityCusts": 351382,
+          "CityCusts": 351364,
           "County": "milwaukee",
-          "CountyCusts": 479301,
-          "Zip": "53218",
-          "ZipCusts": 16950,
+          "CountyCusts": 479285,
+          "Zip": "53204",
+          "ZipCusts": 17573,
           "Region": "southeast wi",
-          "RegionCusts": 1075137
-        }
-      ]
-    },
-    {
-      "Latitude": 43.214813553440734,
-      "Longitude": -88.11136505189945,
-      "OffTime": "Dec 10, 8:17 p.m.",
-      "ETR": "Dec 10, 11:00 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 10, 9:50 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "germantown",
-          "CityCusts": 10407,
-          "County": "washington",
-          "CountyCusts": 61742,
-          "Zip": "53022",
-          "ZipCusts": 10406,
-          "Region": "southeast wi",
-          "RegionCusts": 1075137
+          "RegionCusts": 1075175
         }
       ]
     }
