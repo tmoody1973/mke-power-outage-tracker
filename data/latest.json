@@ -1,4 +1,51 @@
 {
-  "captured_at": "2026-12-10T10:48:00+00:00",
-  "events": []
+  "captured_at": "2026-12-11T03:59:59+00:00",
+  "events": [
+    {
+      "Latitude": 43.11756963042267,
+      "Longitude": -87.9831571468923,
+      "OffTime": "Dec 10, 9:43 p.m.",
+      "ETR": "Dec 11, 12:30 a.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 10, 9:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351382,
+          "County": "milwaukee",
+          "CountyCusts": 479301,
+          "Zip": "53218",
+          "ZipCusts": 16950,
+          "Region": "southeast wi",
+          "RegionCusts": 1075137
+        }
+      ]
+    },
+    {
+      "Latitude": 43.214813553440734,
+      "Longitude": -88.11136505189945,
+      "OffTime": "Dec 10, 8:17 p.m.",
+      "ETR": "Dec 10, 11:00 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 10, 9:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "germantown",
+          "CityCusts": 10407,
+          "County": "washington",
+          "CountyCusts": 61742,
+          "Zip": "53022",
+          "ZipCusts": 10406,
+          "Region": "southeast wi",
+          "RegionCusts": 1075137
+        }
+      ]
+    }
+  ]
 }
