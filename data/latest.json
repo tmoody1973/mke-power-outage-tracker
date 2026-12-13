@@ -1,49 +1,83 @@
 {
-  "captured_at": "2026-12-12T10:44:12+00:00",
+  "captured_at": "2026-12-13T02:21:37+00:00",
   "events": [
     {
-      "Latitude": 46.21351525729462,
-      "Longitude": -88.37747959973723,
-      "OffTime": "Dec 12, 2:48 a.m.",
-      "ETR": "Not yet determined",
-      "CrewStatus": "On site",
+      "Latitude": 43.5794362826375,
+      "Longitude": -88.19975038008107,
+      "OffTime": "Dec 12, 7:52 p.m.",
+      "ETR": "Dec 12, 10:30 p.m.",
+      "CrewStatus": "Assigned",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 12, 4:40 a.m.",
+      "LastUpdated": "Dec 12, 8:20 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 2,
-          "City": "crystal falls",
-          "CityCusts": 2037,
-          "County": "iron",
-          "CountyCusts": 4290,
-          "Zip": "49920",
-          "ZipCusts": 2040,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41505
+          "AffectedCusts": 3,
+          "City": "campbellsport",
+          "CityCusts": 3470,
+          "County": "fond du lac",
+          "CountyCusts": 6965,
+          "Zip": "53010",
+          "ZipCusts": 3468,
+          "Region": "southeast wi",
+          "RegionCusts": 1075176
         }
       ]
     },
     {
-      "Latitude": 43.010057793054315,
-      "Longitude": -87.92840163878263,
-      "OffTime": "Dec 12, 3:34 a.m.",
-      "ETR": "Dec 12, 6:30 a.m.",
-      "CrewStatus": "On the way",
+      "Latitude": 44.64448179577948,
+      "Longitude": -88.33259448295391,
+      "OffTime": "Dec 12, 8:06 p.m.",
+      "ETR": "Dec 12, 11:00 p.m.",
+      "CrewStatus": "Assigned",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 12, 4:40 a.m.",
+      "LastUpdated": "Dec 12, 8:20 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
+          "AffectedCusts": 8,
+          "City": "pulaski",
+          "CityCusts": 2767,
+          "County": "shawano",
+          "CountyCusts": 8380,
+          "Zip": "54162",
+          "ZipCusts": 2768,
+          "Region": "fox valley wi",
+          "RegionCusts": 143845
+        }
+      ]
+    },
+    {
+      "Latitude": 43.19130765712548,
+      "Longitude": -87.9441378579056,
+      "OffTime": "Dec 12, 7:51 p.m.",
+      "ETR": "Dec 12, 10:30 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 12, 8:20 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 3,
           "City": "milwaukee",
           "CityCusts": 351364,
           "County": "milwaukee",
           "CountyCusts": 479285,
-          "Zip": "53204",
-          "ZipCusts": 17573,
+          "Zip": "53217",
+          "ZipCusts": 15167,
           "Region": "southeast wi",
-          "RegionCusts": 1075175
+          "RegionCusts": 1075176
+        },
+        {
+          "AffectedCusts": 4,
+          "City": "river hills",
+          "CityCusts": 474,
+          "County": "milwaukee",
+          "CountyCusts": 479285,
+          "Zip": "53217",
+          "ZipCusts": 15167,
+          "Region": "southeast wi",
+          "RegionCusts": 1075176
         }
       ]
     }
