@@ -1,51 +1,41 @@
 {
-  "captured_at": "2026-12-15T02:41:38+00:00",
+  "captured_at": "2026-12-15T22:09:39+00:00",
   "events": [
     {
-      "Latitude": 44.6126291046897,
-      "Longitude": -88.31736300108379,
-      "OffTime": "Dec 14, 6:01 p.m.",
-      "ETR": "Dec 14, 9:00 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "We Energies overhead line problem",
-      "LastUpdated": "Dec 14, 8:40 p.m.",
+      "Latitude": 43.08439855622942,
+      "Longitude": -87.9011653146633,
+      "OffTime": "Dec 15, 3:32 p.m.",
+      "ETR": "Dec 15, 6:30 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 15, 4:00 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 54,
-          "City": "seymour",
-          "CityCusts": 4009,
-          "County": "outagamie",
-          "CountyCusts": 80462,
-          "Zip": "54165",
-          "ZipCusts": 4029,
-          "Region": "fox valley wi",
-          "RegionCusts": 143843
-        },
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351424,
+          "County": "milwaukee",
+          "CountyCusts": 479352,
+          "Zip": "53212",
+          "ZipCusts": 17038,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        }
+      ]
+    },
+    {
+      "Latitude": 44.613597815706214,
+      "Longitude": -88.24611959776271,
+      "OffTime": "Dec 15, 3:14 p.m.",
+      "ETR": "Dec 15, 6:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 15, 4:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
         {
-          "AffectedCusts": 94,
-          "City": "bonduel",
-          "CityCusts": 2057,
-          "County": "shawano",
-          "CountyCusts": 8380,
-          "Zip": "54107",
-          "ZipCusts": 2061,
-          "Region": "fox valley wi",
-          "RegionCusts": 143843
-        },
-        {
-          "AffectedCusts": 2,
-          "City": "navarino",
-          "CityCusts": 3,
-          "County": "shawano",
-          "CountyCusts": 8380,
-          "Zip": "54107",
-          "ZipCusts": 2061,
-          "Region": "fox valley wi",
-          "RegionCusts": 143843
-        },
-        {
-          "AffectedCusts": 65,
+          "AffectedCusts": 1,
           "City": "pulaski",
           "CityCusts": 2767,
           "County": "shawano",
@@ -53,63 +43,30 @@
           "Zip": "54162",
           "ZipCusts": 2768,
           "Region": "fox valley wi",
-          "RegionCusts": 143843
-        },
-        {
-          "AffectedCusts": 28,
-          "City": "seymour",
-          "CityCusts": 4009,
-          "County": "shawano",
-          "CountyCusts": 8380,
-          "Zip": "54165",
-          "ZipCusts": 4029,
-          "Region": "fox valley wi",
-          "RegionCusts": 143843
-        },
-        {
-          "AffectedCusts": 1,
-          "City": "bonduel",
-          "CityCusts": 2057,
-          "County": "outagamie",
-          "CountyCusts": 80462,
-          "Zip": "54107",
-          "ZipCusts": 2061,
-          "Region": "fox valley wi",
-          "RegionCusts": 143843
-        },
-        {
-          "AffectedCusts": 7,
-          "City": "black creek",
-          "CityCusts": 2436,
-          "County": "outagamie",
-          "CountyCusts": 80462,
-          "Zip": "54106",
-          "ZipCusts": 2438,
-          "Region": "fox valley wi",
-          "RegionCusts": 143843
+          "RegionCusts": 143847
         }
       ]
     },
     {
-      "Latitude": 43.06642923797999,
-      "Longitude": -87.95305221917587,
-      "OffTime": "Dec 14, 8:27 p.m.",
-      "ETR": "Dec 14, 11:00 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 14, 8:40 p.m.",
+      "Latitude": 43.035620716502585,
+      "Longitude": -88.10585200939062,
+      "OffTime": "Dec 15, 3:10 p.m.",
+      "ETR": "Dec 15, 6:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "We Energies equipment problem",
+      "LastUpdated": "Dec 15, 4:00 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351391,
-          "County": "milwaukee",
-          "CountyCusts": 479309,
-          "Zip": "53210",
-          "ZipCusts": 12192,
+          "AffectedCusts": 4,
+          "City": "brookfield",
+          "CityCusts": 23477,
+          "County": "waukesha",
+          "CountyCusts": 203952,
+          "Zip": "53005",
+          "ZipCusts": 11569,
           "Region": "southeast wi",
-          "RegionCusts": 1075233
+          "RegionCusts": 1075398
         }
       ]
     }
