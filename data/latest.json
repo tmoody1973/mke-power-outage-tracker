@@ -1,70 +1,239 @@
 {
-  "captured_at": "2026-12-15T22:09:39+00:00",
+  "captured_at": "2026-12-16T09:49:25+00:00",
   "events": [
     {
-      "Latitude": 43.08439855622942,
-      "Longitude": -87.9011653146633,
-      "OffTime": "Dec 15, 3:32 p.m.",
-      "ETR": "Dec 15, 6:30 p.m.",
-      "CrewStatus": "On the way",
+      "Latitude": 43.4272946892351,
+      "Longitude": -88.1838639946344,
+      "OffTime": "Dec 16, 2:21 a.m.",
+      "ETR": "Dec 16, 5:30 a.m.",
+      "CrewStatus": "On site",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 15, 4:00 p.m.",
+      "LastUpdated": "Dec 16, 3:40 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351424,
-          "County": "milwaukee",
-          "CountyCusts": 479352,
-          "Zip": "53212",
-          "ZipCusts": 17038,
+          "AffectedCusts": 658,
+          "City": "west bend",
+          "CityCusts": 26124,
+          "County": "washington",
+          "CountyCusts": 61743,
+          "Zip": "53095",
+          "ZipCusts": 15599,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        },
+        {
+          "AffectedCusts": 216,
+          "City": "west bend",
+          "CityCusts": 26124,
+          "County": "washington",
+          "CountyCusts": 61743,
+          "Zip": "53090",
+          "ZipCusts": 10556,
           "Region": "southeast wi",
           "RegionCusts": 1075398
         }
       ]
     },
     {
-      "Latitude": 44.613597815706214,
-      "Longitude": -88.24611959776271,
-      "OffTime": "Dec 15, 3:14 p.m.",
-      "ETR": "Dec 15, 6:00 p.m.",
-      "CrewStatus": "On site",
+      "Latitude": 43.404118311754544,
+      "Longitude": -88.17834119024546,
+      "OffTime": "Dec 16, 2:30 a.m.",
+      "ETR": "Dec 16, 5:30 a.m.",
+      "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 15, 4:00 p.m.",
+      "LastUpdated": "Dec 16, 3:40 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "pulaski",
-          "CityCusts": 2767,
-          "County": "shawano",
-          "CountyCusts": 8380,
-          "Zip": "54162",
-          "ZipCusts": 2768,
-          "Region": "fox valley wi",
-          "RegionCusts": 143847
+          "City": "west bend",
+          "CityCusts": 26124,
+          "County": "washington",
+          "CountyCusts": 61743,
+          "Zip": "53095",
+          "ZipCusts": 15599,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
         }
       ]
     },
     {
-      "Latitude": 43.035620716502585,
-      "Longitude": -88.10585200939062,
-      "OffTime": "Dec 15, 3:10 p.m.",
-      "ETR": "Dec 15, 6:00 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "We Energies equipment problem",
-      "LastUpdated": "Dec 15, 4:00 p.m.",
+      "Latitude": 42.93137181962582,
+      "Longitude": -87.97930735249544,
+      "OffTime": "Dec 15, 4:10 p.m.",
+      "ETR": "Dec 16, 4:00 a.m.",
+      "CrewStatus": "Specialized crew needed",
+      "Cause": "Third-party damage",
+      "LastUpdated": "Dec 16, 3:40 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 4,
+          "AffectedCusts": 3,
+          "City": "greendale",
+          "CityCusts": 7128,
+          "County": "milwaukee",
+          "CountyCusts": 479352,
+          "Zip": "53129",
+          "ZipCusts": 7127,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        }
+      ]
+    },
+    {
+      "Latitude": 43.43810097198446,
+      "Longitude": -88.17202570750973,
+      "OffTime": "Dec 16, 2:21 a.m.",
+      "ETR": "Dec 16, 5:00 a.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 16, 3:40 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "west bend",
+          "CityCusts": 26124,
+          "County": "dodge",
+          "CountyCusts": 17229,
+          "Zip": "53095",
+          "ZipCusts": 15599,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        },
+        {
+          "AffectedCusts": 1,
+          "City": "cudahy",
+          "CityCusts": 9856,
+          "County": "milwaukee",
+          "CountyCusts": 479352,
+          "Zip": "53110",
+          "ZipCusts": 9855,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        },
+        {
+          "AffectedCusts": 1,
+          "City": "gillett",
+          "CityCusts": 1127,
+          "County": "oconto",
+          "CountyCusts": 1183,
+          "Zip": "54124",
+          "ZipCusts": 1131,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        },
+        {
+          "AffectedCusts": 5,
+          "City": "west bend",
+          "CityCusts": 26124,
+          "County": "washington",
+          "CountyCusts": 61743,
+          "Zip": "53090",
+          "ZipCusts": 10556,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        },
+        {
+          "AffectedCusts": 3,
+          "City": "iron ridge",
+          "CityCusts": 1063,
+          "County": "dodge",
+          "CountyCusts": 17229,
+          "Zip": "53035",
+          "ZipCusts": 1062,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        },
+        {
+          "AffectedCusts": 1550,
+          "City": "west bend",
+          "CityCusts": 26124,
+          "County": "washington",
+          "CountyCusts": 61743,
+          "Zip": "53095",
+          "ZipCusts": 15599,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        },
+        {
+          "AffectedCusts": 1,
+          "City": "racine",
+          "CityCusts": 59008,
+          "County": "racine",
+          "CountyCusts": 102942,
+          "Zip": "53402",
+          "ZipCusts": 15979,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        }
+      ]
+    },
+    {
+      "Latitude": 43.42815696268592,
+      "Longitude": -88.15115202278076,
+      "OffTime": "Dec 16, 3:32 a.m.",
+      "ETR": "Dec 16, 6:30 a.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 16, 3:40 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "west bend",
+          "CityCusts": 26124,
+          "County": "washington",
+          "CountyCusts": 61743,
+          "Zip": "53095",
+          "ZipCusts": 15599,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        }
+      ]
+    },
+    {
+      "Latitude": 43.03049538027568,
+      "Longitude": -88.11567568027813,
+      "OffTime": "Dec 15, 11:52 p.m.",
+      "ETR": "Dec 16, 6:00 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 16, 3:40 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
           "City": "brookfield",
           "CityCusts": 23477,
           "County": "waukesha",
           "CountyCusts": 203952,
           "Zip": "53005",
           "ZipCusts": 11569,
+          "Region": "southeast wi",
+          "RegionCusts": 1075398
+        }
+      ]
+    },
+    {
+      "Latitude": 43.6573938255169,
+      "Longitude": -88.00592625492038,
+      "OffTime": "Dec 16, 2:41 a.m.",
+      "ETR": "Dec 16, 5:30 a.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 16, 3:40 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "west bend",
+          "CityCusts": 26124,
+          "County": "washington",
+          "CountyCusts": 61743,
+          "Zip": "53095",
+          "ZipCusts": 15599,
           "Region": "southeast wi",
           "RegionCusts": 1075398
         }
