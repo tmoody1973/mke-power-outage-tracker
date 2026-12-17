@@ -1,60 +1,14 @@
 {
-  "captured_at": "2026-12-17T01:05:41+00:00",
+  "captured_at": "2026-12-17T07:12:40+00:00",
   "events": [
-    {
-      "Latitude": 43.049925537301014,
-      "Longitude": -88.29698979135723,
-      "OffTime": "Dec 16, 4:33 p.m.",
-      "ETR": "Dec 16, 8:00 p.m.",
-      "CrewStatus": "Specialized crew needed",
-      "Cause": "We Energies fuse problem",
-      "LastUpdated": "Dec 16, 7:00 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "pewaukee",
-          "CityCusts": 14899,
-          "County": "waukesha",
-          "CountyCusts": 203949,
-          "Zip": "53072",
-          "ZipCusts": 14964,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 43.00247727961008,
-      "Longitude": -87.92922572379781,
-      "OffTime": "Dec 16, 1:40 p.m.",
-      "ETR": "Dec 16, 8:00 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Transformer problem",
-      "LastUpdated": "Dec 16, 7:00 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351411,
-          "County": "milwaukee",
-          "CountyCusts": 479346,
-          "Zip": "53215",
-          "ZipCusts": 22250,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
     {
       "Latitude": 43.44735409615004,
       "Longitude": -88.17955995336662,
       "OffTime": "Dec 16, 6:58 p.m.",
-      "ETR": "Not yet determined",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 7:00 p.m.",
+      "ETR": "Dec 17, 2:30 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 17, 1:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
@@ -67,29 +21,6 @@
           "ZipCusts": 10555,
           "Region": "southeast wi",
           "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 44.35925512649237,
-      "Longitude": -88.88590897011846,
-      "OffTime": "Dec 16, 5:01 p.m.",
-      "ETR": "Dec 16, 8:00 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 7:00 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 2,
-          "City": "weyauwega",
-          "CityCusts": 2751,
-          "County": "waupaca",
-          "CountyCusts": 8945,
-          "Zip": "54983",
-          "ZipCusts": 2751,
-          "Region": "fox valley wi",
-          "RegionCusts": 143868
         }
       ]
     }
