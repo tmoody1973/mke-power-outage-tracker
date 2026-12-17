@@ -1,72 +1,26 @@
 {
-  "captured_at": "2026-12-17T14:20:19+00:00",
+  "captured_at": "2026-12-17T19:10:41+00:00",
   "events": [
     {
-      "Latitude": 43.43134971394369,
-      "Longitude": -88.17981625193435,
-      "OffTime": "Dec 17, 8:08 a.m.",
-      "ETR": "Not yet determined",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 17, 8:10 a.m.",
+      "Latitude": 44.18530499517998,
+      "Longitude": -89.024099238286,
+      "OffTime": "Dec 17, 12:13 p.m.",
+      "ETR": "Dec 17, 3:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 17, 1:10 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "west bend",
-          "CityCusts": 26124,
-          "County": "washington",
-          "CountyCusts": 61742,
-          "Zip": "53090",
-          "ZipCusts": 10554,
-          "Region": "southeast wi",
-          "RegionCusts": 1075401
-        }
-      ]
-    },
-    {
-      "Latitude": 42.60819519579379,
-      "Longitude": -88.05942520696723,
-      "OffTime": "Dec 17, 7:57 a.m.",
-      "ETR": "Dec 17, 11:00 a.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 17, 8:10 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "bristol",
-          "CityCusts": 3718,
-          "County": "kenosha",
-          "CountyCusts": 80516,
-          "Zip": "53104",
-          "ZipCusts": 3710,
-          "Region": "southeast wi",
-          "RegionCusts": 1075401
-        }
-      ]
-    },
-    {
-      "Latitude": 43.034016043661474,
-      "Longitude": -88.18654201667019,
-      "OffTime": "Dec 17, 7:34 a.m.",
-      "ETR": "Dec 17, 10:30 a.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 17, 8:10 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "waukesha",
-          "CityCusts": 48463,
-          "County": "waukesha",
-          "CountyCusts": 203946,
-          "Zip": "53186",
-          "ZipCusts": 17759,
-          "Region": "southeast wi",
-          "RegionCusts": 1075401
+          "City": "pine river",
+          "CityCusts": 201,
+          "County": "waushara",
+          "CountyCusts": 869,
+          "Zip": "54965",
+          "ZipCusts": 201,
+          "Region": "fox valley wi",
+          "RegionCusts": 143908
         }
       ]
     },
@@ -74,10 +28,10 @@
       "Latitude": 42.509799115027896,
       "Longitude": -88.12297759929392,
       "OffTime": "Dec 17, 6:39 a.m.",
-      "ETR": "Dec 17, 9:30 a.m.",
+      "ETR": "Dec 17, 3:00 p.m.",
       "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 17, 8:10 a.m.",
+      "Cause": "Third-party damage",
+      "LastUpdated": "Dec 17, 1:10 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
@@ -94,23 +48,160 @@
       ]
     },
     {
-      "Latitude": 43.217719541306025,
-      "Longitude": -88.72268003801241,
-      "OffTime": "Dec 17, 6:51 a.m.",
-      "ETR": "Dec 17, 9:30 a.m.",
-      "CrewStatus": "On site",
+      "Latitude": 42.6371651481607,
+      "Longitude": -87.87541261086062,
+      "OffTime": "Dec 17, 12:25 p.m.",
+      "ETR": "Dec 17, 3:00 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 17, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "kenosha",
+          "CityCusts": 54322,
+          "County": "kenosha",
+          "CountyCusts": 80516,
+          "Zip": "53144",
+          "ZipCusts": 14091,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
+        }
+      ]
+    },
+    {
+      "Latitude": 43.1300029205824,
+      "Longitude": -87.9107615972521,
+      "OffTime": "Dec 17, 12:54 p.m.",
+      "ETR": "Dec 17, 3:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 17, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 11,
+          "City": "milwaukee",
+          "CityCusts": 351374,
+          "County": "milwaukee",
+          "CountyCusts": 479333,
+          "Zip": "53217",
+          "ZipCusts": 15161,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
+        },
+        {
+          "AffectedCusts": 4,
+          "City": "whitefish bay",
+          "CityCusts": 1808,
+          "County": "milwaukee",
+          "CountyCusts": 479333,
+          "Zip": "53217",
+          "ZipCusts": 15161,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
+        }
+      ]
+    },
+    {
+      "Latitude": 44.565457916689944,
+      "Longitude": -88.46550637701417,
+      "OffTime": "Dec 17, 10:18 a.m.",
+      "ETR": "Dec 17, 2:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Dec 17, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 10,
+          "City": "nichols",
+          "CityCusts": 158,
+          "County": "outagamie",
+          "CountyCusts": 80526,
+          "Zip": "54152",
+          "ZipCusts": 156,
+          "Region": "fox valley wi",
+          "RegionCusts": 143908
+        }
+      ]
+    },
+    {
+      "Latitude": 42.982199019384254,
+      "Longitude": -88.39275871139405,
+      "OffTime": "Dec 17, 10:28 a.m.",
+      "ETR": "Dec 17, 3:00 p.m.",
+      "CrewStatus": "Assigned",
       "Cause": "Third-party damage",
-      "LastUpdated": "Dec 17, 8:10 a.m.",
+      "LastUpdated": "Dec 17, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "waukesha",
+          "CityCusts": 48463,
+          "County": "waukesha",
+          "CountyCusts": 203946,
+          "Zip": "53189",
+          "ZipCusts": 12990,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
+        },
+        {
+          "AffectedCusts": 6,
+          "City": "dousman",
+          "CityCusts": 3959,
+          "County": "waukesha",
+          "CountyCusts": 203946,
+          "Zip": "53118",
+          "ZipCusts": 3854,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
+        }
+      ]
+    },
+    {
+      "Latitude": 44.186316036699935,
+      "Longitude": -89.02494088057726,
+      "OffTime": "Dec 17, 10:52 a.m.",
+      "ETR": "Dec 17, 1:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 17, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 14,
+          "City": "pine river",
+          "CityCusts": 201,
+          "County": "waushara",
+          "CountyCusts": 869,
+          "Zip": "54965",
+          "ZipCusts": 201,
+          "Region": "fox valley wi",
+          "RegionCusts": 143908
+        }
+      ]
+    },
+    {
+      "Latitude": 43.08783913518679,
+      "Longitude": -88.57981962275693,
+      "OffTime": "Dec 17, 8:46 a.m.",
+      "ETR": "Dec 17, 4:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Broken pole",
+      "LastUpdated": "Dec 17, 1:10 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 2,
-          "City": "watertown",
-          "CityCusts": 16267,
-          "County": "dodge",
-          "CountyCusts": 17232,
-          "Zip": "53098",
-          "ZipCusts": 6062,
+          "City": "oconomowoc",
+          "CityCusts": 8569,
+          "County": "jefferson",
+          "CountyCusts": 35286,
+          "Zip": "53066",
+          "ZipCusts": 8995,
           "Region": "southeast wi",
           "RegionCusts": 1075401
         }
