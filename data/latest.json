@@ -1,26 +1,118 @@
 {
-  "captured_at": "2026-12-17T07:12:40+00:00",
+  "captured_at": "2026-12-17T14:20:19+00:00",
   "events": [
     {
-      "Latitude": 43.44735409615004,
-      "Longitude": -88.17955995336662,
-      "OffTime": "Dec 16, 6:58 p.m.",
-      "ETR": "Dec 17, 2:30 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Underground cable problem",
-      "LastUpdated": "Dec 17, 1:10 a.m.",
+      "Latitude": 43.43134971394369,
+      "Longitude": -88.17981625193435,
+      "OffTime": "Dec 17, 8:08 a.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 17, 8:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
           "City": "west bend",
-          "CityCusts": 26126,
+          "CityCusts": 26124,
           "County": "washington",
-          "CountyCusts": 61746,
+          "CountyCusts": 61742,
           "Zip": "53090",
-          "ZipCusts": 10555,
+          "ZipCusts": 10554,
           "Region": "southeast wi",
-          "RegionCusts": 1075418
+          "RegionCusts": 1075401
+        }
+      ]
+    },
+    {
+      "Latitude": 42.60819519579379,
+      "Longitude": -88.05942520696723,
+      "OffTime": "Dec 17, 7:57 a.m.",
+      "ETR": "Dec 17, 11:00 a.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 17, 8:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "bristol",
+          "CityCusts": 3718,
+          "County": "kenosha",
+          "CountyCusts": 80516,
+          "Zip": "53104",
+          "ZipCusts": 3710,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
+        }
+      ]
+    },
+    {
+      "Latitude": 43.034016043661474,
+      "Longitude": -88.18654201667019,
+      "OffTime": "Dec 17, 7:34 a.m.",
+      "ETR": "Dec 17, 10:30 a.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 17, 8:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "waukesha",
+          "CityCusts": 48463,
+          "County": "waukesha",
+          "CountyCusts": 203946,
+          "Zip": "53186",
+          "ZipCusts": 17759,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
+        }
+      ]
+    },
+    {
+      "Latitude": 42.509799115027896,
+      "Longitude": -88.12297759929392,
+      "OffTime": "Dec 17, 6:39 a.m.",
+      "ETR": "Dec 17, 9:30 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 17, 8:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "trevor",
+          "CityCusts": 2966,
+          "County": "kenosha",
+          "CountyCusts": 80516,
+          "Zip": "53179",
+          "ZipCusts": 2971,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
+        }
+      ]
+    },
+    {
+      "Latitude": 43.217719541306025,
+      "Longitude": -88.72268003801241,
+      "OffTime": "Dec 17, 6:51 a.m.",
+      "ETR": "Dec 17, 9:30 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Third-party damage",
+      "LastUpdated": "Dec 17, 8:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 2,
+          "City": "watertown",
+          "CityCusts": 16267,
+          "County": "dodge",
+          "CountyCusts": 17232,
+          "Zip": "53098",
+          "ZipCusts": 6062,
+          "Region": "southeast wi",
+          "RegionCusts": 1075401
         }
       ]
     }
