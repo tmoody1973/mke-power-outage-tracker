@@ -1,109 +1,64 @@
 {
-  "captured_at": "2026-12-16T19:43:43+00:00",
+  "captured_at": "2026-12-17T01:05:41+00:00",
   "events": [
     {
-      "Latitude": 42.564585248249536,
-      "Longitude": -88.10047064188625,
-      "OffTime": "Dec 16, 12:49 p.m.",
-      "ETR": "Dec 16, 3:30 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "salem",
-          "CityCusts": 4979,
-          "County": "kenosha",
-          "CountyCusts": 80513,
-          "Zip": "53168",
-          "ZipCusts": 4990,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 43.000991107861594,
-      "Longitude": -88.0364567475641,
-      "OffTime": "Dec 16, 11:44 a.m.",
-      "ETR": "Dec 16, 2:30 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 12,
-          "City": "milwaukee",
-          "CityCusts": 351411,
-          "County": "milwaukee",
-          "CountyCusts": 479346,
-          "Zip": "53227",
-          "ZipCusts": 12595,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        },
-        {
-          "AffectedCusts": 1,
-          "City": "west allis",
-          "CityCusts": 15125,
-          "County": "milwaukee",
-          "CountyCusts": 479346,
-          "Zip": "53227",
-          "ZipCusts": 12595,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 43.11692711625264,
-      "Longitude": -87.98430415885258,
-      "OffTime": "Dec 16, 1:09 p.m.",
-      "ETR": "Dec 16, 4:00 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351411,
-          "County": "milwaukee",
-          "CountyCusts": 479346,
-          "Zip": "53218",
-          "ZipCusts": 16950,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 43.4345866408792,
-      "Longitude": -88.13126114998194,
-      "OffTime": "Dec 16, 11:25 a.m.",
-      "ETR": "Dec 16, 2:00 p.m.",
+      "Latitude": 43.049925537301014,
+      "Longitude": -88.29698979135723,
+      "OffTime": "Dec 16, 4:33 p.m.",
+      "ETR": "Dec 16, 8:00 p.m.",
       "CrewStatus": "Specialized crew needed",
-      "Cause": "Squirrel contact with equipment",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
+      "Cause": "We Energies fuse problem",
+      "LastUpdated": "Dec 16, 7:00 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "trenton",
-          "CityCusts": 20,
-          "County": "washington",
-          "CountyCusts": 61746,
-          "Zip": "53090",
-          "ZipCusts": 10555,
+          "City": "pewaukee",
+          "CityCusts": 14899,
+          "County": "waukesha",
+          "CountyCusts": 203949,
+          "Zip": "53072",
+          "ZipCusts": 14964,
           "Region": "southeast wi",
           "RegionCusts": 1075418
-        },
+        }
+      ]
+    },
+    {
+      "Latitude": 43.00247727961008,
+      "Longitude": -87.92922572379781,
+      "OffTime": "Dec 16, 1:40 p.m.",
+      "ETR": "Dec 16, 8:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Dec 16, 7:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
         {
-          "AffectedCusts": 24,
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351411,
+          "County": "milwaukee",
+          "CountyCusts": 479346,
+          "Zip": "53215",
+          "ZipCusts": 22250,
+          "Region": "southeast wi",
+          "RegionCusts": 1075418
+        }
+      ]
+    },
+    {
+      "Latitude": 43.44735409615004,
+      "Longitude": -88.17955995336662,
+      "OffTime": "Dec 16, 6:58 p.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 16, 7:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
           "City": "west bend",
           "CityCusts": 26126,
           "County": "washington",
@@ -112,178 +67,29 @@
           "ZipCusts": 10555,
           "Region": "southeast wi",
           "RegionCusts": 1075418
-        },
-        {
-          "AffectedCusts": 2,
-          "City": "trenton",
-          "CityCusts": 20,
-          "County": "washington",
-          "CountyCusts": 61746,
-          "Zip": "53095",
-          "ZipCusts": 15602,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
         }
       ]
     },
     {
-      "Latitude": 42.936628580883905,
-      "Longitude": -88.16902586788021,
-      "OffTime": "Dec 16, 1:30 p.m.",
-      "ETR": "Dec 16, 4:30 p.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "new berlin",
-          "CityCusts": 20460,
-          "County": "waukesha",
-          "CountyCusts": 203949,
-          "Zip": "53146",
-          "ZipCusts": 3698,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 44.37994424975475,
-      "Longitude": -88.60081329442684,
-      "OffTime": "Dec 16, 11:47 a.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
+      "Latitude": 44.35925512649237,
+      "Longitude": -88.88590897011846,
+      "OffTime": "Dec 16, 5:01 p.m.",
+      "ETR": "Dec 16, 8:00 p.m.",
       "CrewStatus": "On site",
-      "Cause": "Wildlife contact with equipment",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 16, 7:00 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 2,
-          "City": "hortonville",
-          "CityCusts": 4678,
-          "County": "outagamie",
-          "CountyCusts": 80487,
-          "Zip": "54944",
-          "ZipCusts": 4684,
+          "City": "weyauwega",
+          "CityCusts": 2751,
+          "County": "waupaca",
+          "CountyCusts": 8945,
+          "Zip": "54983",
+          "ZipCusts": 2751,
           "Region": "fox valley wi",
           "RegionCusts": 143868
-        }
-      ]
-    },
-    {
-      "Latitude": 43.022745644127625,
-      "Longitude": -87.92434466226214,
-      "OffTime": "Dec 16, 1:26 p.m.",
-      "ETR": "Dec 16, 4:00 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351411,
-          "County": "milwaukee",
-          "CountyCusts": 479346,
-          "Zip": "53204",
-          "ZipCusts": 17577,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 43.416047108611316,
-      "Longitude": -88.18043663102878,
-      "OffTime": "Dec 16, 1:30 p.m.",
-      "ETR": "Dec 16, 4:30 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "west bend",
-          "CityCusts": 26126,
-          "County": "washington",
-          "CountyCusts": 61746,
-          "Zip": "53095",
-          "ZipCusts": 15602,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 43.4122867507268,
-      "Longitude": -88.1807061116396,
-      "OffTime": "Dec 16, 9:32 a.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
-      "CrewStatus": "Specialized crew needed",
-      "Cause": "We Energies overhead line problem",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 58,
-          "City": "west bend",
-          "CityCusts": 26126,
-          "County": "washington",
-          "CountyCusts": 61746,
-          "Zip": "53095",
-          "ZipCusts": 15602,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 42.97241798007912,
-      "Longitude": -88.101540679238,
-      "OffTime": "Dec 16, 12:57 p.m.",
-      "ETR": "Dec 16, 4:00 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "new berlin",
-          "CityCusts": 20460,
-          "County": "waukesha",
-          "CountyCusts": 203949,
-          "Zip": "53151",
-          "ZipCusts": 16750,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
-        }
-      ]
-    },
-    {
-      "Latitude": 43.51755858321798,
-      "Longitude": -88.23091871472246,
-      "OffTime": "Dec 16, 12:12 p.m.",
-      "ETR": "Dec 16, 3:00 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 16, 1:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 39,
-          "City": "kewaskum",
-          "CityCusts": 4422,
-          "County": "washington",
-          "CountyCusts": 61746,
-          "Zip": "53040",
-          "ZipCusts": 4428,
-          "Region": "southeast wi",
-          "RegionCusts": 1075418
         }
       ]
     }
