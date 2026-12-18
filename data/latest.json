@@ -1,4 +1,28 @@
 {
-  "captured_at": "2026-12-18T07:32:39+00:00",
-  "events": []
+  "captured_at": "2026-12-18T14:23:05+00:00",
+  "events": [
+    {
+      "Latitude": 43.24829044096682,
+      "Longitude": -88.71027373069732,
+      "OffTime": "Dec 18, 8:02 a.m.",
+      "ETR": "Dec 18, 11:00 a.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 18, 8:20 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 3,
+          "City": "watertown",
+          "CityCusts": 16267,
+          "County": "dodge",
+          "CountyCusts": 17230,
+          "Zip": "53098",
+          "ZipCusts": 6062,
+          "Region": "southeast wi",
+          "RegionCusts": 1075449
+        }
+      ]
+    }
+  ]
 }
