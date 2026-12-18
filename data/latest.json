@@ -1,24 +1,93 @@
 {
-  "captured_at": "2026-12-18T19:07:07+00:00",
+  "captured_at": "2026-12-18T22:44:22+00:00",
   "events": [
     {
-      "Latitude": 43.182124605767434,
-      "Longitude": -88.01418609793588,
-      "OffTime": "Dec 18, 11:27 a.m.",
-      "ETR": "Dec 18, 2:00 p.m.",
+      "Latitude": 43.00550216988074,
+      "Longitude": -88.23588076757582,
+      "OffTime": "Dec 18, 3:56 p.m.",
+      "ETR": "Dec 18, 6:30 p.m.",
       "CrewStatus": "On site",
-      "Cause": "We Energies equipment problem",
-      "LastUpdated": "Dec 18, 1:00 p.m.",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 18, 4:40 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
+          "AffectedCusts": 17,
+          "City": "waukesha",
+          "CityCusts": 48458,
+          "County": "waukesha",
+          "CountyCusts": 203942,
+          "Zip": "53186",
+          "ZipCusts": 17755,
+          "Region": "southeast wi",
+          "RegionCusts": 1075449
+        }
+      ]
+    },
+    {
+      "Latitude": 42.62861173010603,
+      "Longitude": -87.87665728624219,
+      "OffTime": "Dec 18, 4:29 p.m.",
+      "ETR": "Dec 18, 7:30 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 18, 4:40 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 59,
+          "City": "kenosha",
+          "CityCusts": 54319,
+          "County": "kenosha",
+          "CountyCusts": 80515,
+          "Zip": "53144",
+          "ZipCusts": 14092,
+          "Region": "southeast wi",
+          "RegionCusts": 1075449
+        }
+      ]
+    },
+    {
+      "Latitude": 43.05797318748638,
+      "Longitude": -87.93098829664078,
+      "OffTime": "Dec 18, 1:02 p.m.",
+      "ETR": "Dec 18, 5:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Vehicle accident",
+      "LastUpdated": "Dec 18, 4:40 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 6,
           "City": "milwaukee",
           "CityCusts": 351349,
           "County": "milwaukee",
           "CountyCusts": 479380,
-          "Zip": "53224",
-          "ZipCusts": 9494,
+          "Zip": "53205",
+          "ZipCusts": 4129,
+          "Region": "southeast wi",
+          "RegionCusts": 1075449
+        }
+      ]
+    },
+    {
+      "Latitude": 43.05779425305069,
+      "Longitude": -87.93000703212758,
+      "OffTime": "Dec 18, 4:22 p.m.",
+      "ETR": "Dec 18, 7:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 18, 4:40 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 2,
+          "City": "milwaukee",
+          "CityCusts": 351349,
+          "County": "milwaukee",
+          "CountyCusts": 479380,
+          "Zip": "53205",
+          "ZipCusts": 4129,
           "Region": "southeast wi",
           "RegionCusts": 1075449
         }
