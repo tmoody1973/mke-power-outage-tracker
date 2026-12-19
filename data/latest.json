@@ -1,14 +1,14 @@
 {
-  "captured_at": "2026-12-19T06:58:19+00:00",
+  "captured_at": "2026-12-19T12:57:26+00:00",
   "events": [
     {
-      "Latitude": 42.92315258021542,
-      "Longitude": -88.01461685227156,
+      "Latitude": 42.916519505797524,
+      "Longitude": -88.0191301908926,
       "OffTime": "Dec 18, 11:50 p.m.",
-      "ETR": "Dec 19, 2:30 a.m.",
-      "CrewStatus": "Specialized crew needed",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 19, 12:50 a.m.",
+      "ETR": "Dec 19, 7:00 a.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Dec 19, 6:50 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
@@ -19,6 +19,40 @@
           "CountyCusts": 479380,
           "Zip": "53132",
           "ZipCusts": 17463,
+          "Region": "southeast wi",
+          "RegionCusts": 1075449
+        }
+      ]
+    },
+    {
+      "Latitude": 42.73475787521846,
+      "Longitude": -87.78953007331701,
+      "OffTime": "Dec 19, 2:06 a.m.",
+      "ETR": "Dec 19, 7:00 a.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Dec 19, 6:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 13,
+          "City": "racine",
+          "CityCusts": 59011,
+          "County": "racine",
+          "CountyCusts": 102946,
+          "Zip": "53404",
+          "ZipCusts": 7238,
+          "Region": "southeast wi",
+          "RegionCusts": 1075449
+        },
+        {
+          "AffectedCusts": 7,
+          "City": "racine",
+          "CityCusts": 59011,
+          "County": "racine",
+          "CountyCusts": 102946,
+          "Zip": "53402",
+          "ZipCusts": 15982,
           "Region": "southeast wi",
           "RegionCusts": 1075449
         }
