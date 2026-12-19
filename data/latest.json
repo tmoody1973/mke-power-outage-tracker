@@ -1,47 +1,24 @@
 {
-  "captured_at": "2026-12-19T01:42:08+00:00",
+  "captured_at": "2026-12-19T06:58:19+00:00",
   "events": [
     {
-      "Latitude": 43.00907243165225,
-      "Longitude": -87.92888507365085,
-      "OffTime": "Dec 18, 7:16 p.m.",
-      "ETR": "Dec 18, 10:00 p.m.",
-      "CrewStatus": "Assigned",
+      "Latitude": 42.92315258021542,
+      "Longitude": -88.01461685227156,
+      "OffTime": "Dec 18, 11:50 p.m.",
+      "ETR": "Dec 19, 2:30 a.m.",
+      "CrewStatus": "Specialized crew needed",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 18, 7:40 p.m.",
+      "LastUpdated": "Dec 19, 12:50 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351349,
+          "City": "franklin",
+          "CityCusts": 17462,
           "County": "milwaukee",
           "CountyCusts": 479380,
-          "Zip": "53204",
-          "ZipCusts": 17571,
-          "Region": "southeast wi",
-          "RegionCusts": 1075449
-        }
-      ]
-    },
-    {
-      "Latitude": 42.62861173010603,
-      "Longitude": -87.87665728624219,
-      "OffTime": "Dec 18, 4:28 p.m.",
-      "ETR": "Dec 18, 8:15 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Third-party damage",
-      "LastUpdated": "Dec 18, 7:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 62,
-          "City": "kenosha",
-          "CityCusts": 54319,
-          "County": "kenosha",
-          "CountyCusts": 80515,
-          "Zip": "53144",
-          "ZipCusts": 14092,
+          "Zip": "53132",
+          "ZipCusts": 17463,
           "Region": "southeast wi",
           "RegionCusts": 1075449
         }
