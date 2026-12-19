@@ -1,70 +1,35 @@
 {
-  "captured_at": "2026-12-19T17:26:55+00:00",
+  "captured_at": "2026-12-19T20:24:46+00:00",
   "events": [
     {
-      "Latitude": 42.507981234857255,
-      "Longitude": -88.07845418145698,
-      "OffTime": "Dec 19, 9:51 a.m.",
-      "ETR": "Dec 19, 12:30 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 19, 11:20 a.m.",
+      "Latitude": 43.543289596104145,
+      "Longitude": -88.36284738370668,
+      "OffTime": "Dec 19, 2:01 p.m.",
+      "ETR": "Dec 19, 5:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "",
+      "LastUpdated": "Dec 19, 2:20 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 15,
-          "City": "bristol",
-          "CityCusts": 3719,
-          "County": "kenosha",
-          "CountyCusts": 80515,
-          "Zip": "53104",
-          "ZipCusts": 3711,
+          "AffectedCusts": 21,
+          "City": "campbellsport",
+          "CityCusts": 3469,
+          "County": "washington",
+          "CountyCusts": 61745,
+          "Zip": "53010",
+          "ZipCusts": 3467,
           "Region": "southeast wi",
           "RegionCusts": 1075449
-        }
-      ]
-    },
-    {
-      "Latitude": 43.14155030604636,
-      "Longitude": -87.94410594148034,
-      "OffTime": "Dec 19, 7:43 a.m.",
-      "ETR": "Dec 19, 1:00 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "We Energies overhead line problem",
-      "LastUpdated": "Dec 19, 11:20 a.m.",
-      "IsGlobal": false,
-      "Slices": [
+        },
         {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351349,
-          "County": "milwaukee",
-          "CountyCusts": 479380,
-          "Zip": "53209",
-          "ZipCusts": 23899,
-          "Region": "southeast wi",
-          "RegionCusts": 1075449
-        }
-      ]
-    },
-    {
-      "Latitude": 43.41380041282303,
-      "Longitude": -87.89125944485008,
-      "OffTime": "Dec 19, 8:10 a.m.",
-      "ETR": "Dec 19, 12:00 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "We Energies overhead line problem",
-      "LastUpdated": "Dec 19, 11:20 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "prt washingtn",
-          "CityCusts": 4252,
-          "County": "ozaukee",
-          "CountyCusts": 42865,
-          "Zip": "53074",
-          "ZipCusts": 7489,
+          "AffectedCusts": 23,
+          "City": "campbellsport",
+          "CityCusts": 3469,
+          "County": "fond du lac",
+          "CountyCusts": 6964,
+          "Zip": "53010",
+          "ZipCusts": 3467,
           "Region": "southeast wi",
           "RegionCusts": 1075449
         }
