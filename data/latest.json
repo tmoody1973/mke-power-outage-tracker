@@ -1,81 +1,24 @@
 {
-  "captured_at": "2026-12-20T13:39:35+00:00",
+  "captured_at": "2026-12-20T17:56:15+00:00",
   "events": [
     {
-      "Latitude": 42.91753448943733,
-      "Longitude": -88.54146334682443,
-      "OffTime": "Dec 20, 3:58 a.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
-      "CrewStatus": "On site",
-      "Cause": "Vehicle accident",
-      "LastUpdated": "Dec 20, 7:30 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 6,
-          "City": "dousman",
-          "CityCusts": 3959,
-          "County": "waukesha",
-          "CountyCusts": 203942,
-          "Zip": "53118",
-          "ZipCusts": 3854,
-          "Region": "southeast wi",
-          "RegionCusts": 1075449
-        },
-        {
-          "AffectedCusts": 34,
-          "City": "eagle",
-          "CityCusts": 3007,
-          "County": "waukesha",
-          "CountyCusts": 203942,
-          "Zip": "53119",
-          "ZipCusts": 3006,
-          "Region": "southeast wi",
-          "RegionCusts": 1075449
-        }
-      ]
-    },
-    {
-      "Latitude": 42.9155244575836,
-      "Longitude": -88.5416663566086,
-      "OffTime": "Dec 20, 4:22 a.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
+      "Latitude": 43.42863928251225,
+      "Longitude": -88.26492662501573,
+      "OffTime": "Dec 20, 9:12 a.m.",
+      "ETR": "Dec 20, 2:00 p.m.",
       "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 20, 7:30 a.m.",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Dec 20, 11:50 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "eagle",
-          "CityCusts": 3007,
-          "County": "waukesha",
-          "CountyCusts": 203942,
-          "Zip": "53119",
-          "ZipCusts": 3006,
-          "Region": "southeast wi",
-          "RegionCusts": 1075449
-        }
-      ]
-    },
-    {
-      "Latitude": 42.79499530752625,
-      "Longitude": -87.80107004420464,
-      "OffTime": "Dec 20, 7:03 a.m.",
-      "ETR": "Dec 20, 10:00 a.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 20, 7:30 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "racine",
-          "CityCusts": 59011,
-          "County": "racine",
-          "CountyCusts": 102946,
-          "Zip": "53402",
-          "ZipCusts": 15982,
+          "City": "west bend",
+          "CityCusts": 26126,
+          "County": "washington",
+          "CountyCusts": 61745,
+          "Zip": "53095",
+          "ZipCusts": 15601,
           "Region": "southeast wi",
           "RegionCusts": 1075449
         }
