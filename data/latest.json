@@ -1,26 +1,95 @@
 {
-  "captured_at": "2026-12-20T20:59:05+00:00",
+  "captured_at": "2026-12-21T00:14:45+00:00",
   "events": [
     {
-      "Latitude": 43.07783648783436,
-      "Longitude": -87.90580781696687,
-      "OffTime": "Dec 20, 2:45 p.m.",
+      "Latitude": 45.769330641766494,
+      "Longitude": -88.07049187885794,
+      "OffTime": "Dec 20, 5:00 p.m.",
       "ETR": "Not yet determined",
-      "CrewStatus": "Awaiting Assignment",
+      "CrewStatus": "On site",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 20, 2:50 p.m.",
+      "LastUpdated": "Dec 20, 6:10 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351349,
-          "County": "milwaukee",
-          "CountyCusts": 479380,
-          "Zip": "53212",
-          "ZipCusts": 17039,
+          "City": "niagara",
+          "CityCusts": 2256,
+          "County": "florence",
+          "CountyCusts": 3063,
+          "Zip": "54151",
+          "ZipCusts": 2266,
+          "Region": "upper peninsula mi",
+          "RegionCusts": 41505
+        }
+      ]
+    },
+    {
+      "Latitude": 43.063716936897585,
+      "Longitude": -88.4373596842125,
+      "OffTime": "Dec 20, 5:58 p.m.",
+      "ETR": "Dec 20, 9:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 20, 6:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "oconomowoc",
+          "CityCusts": 8570,
+          "County": "waukesha",
+          "CountyCusts": 203942,
+          "Zip": "53066",
+          "ZipCusts": 8996,
           "Region": "southeast wi",
           "RegionCusts": 1075449
+        }
+      ]
+    },
+    {
+      "Latitude": 42.89406122780056,
+      "Longitude": -87.87922852323595,
+      "OffTime": "Dec 20, 5:52 p.m.",
+      "ETR": "Dec 20, 8:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 20, 6:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "south milwaukee",
+          "CityCusts": 10348,
+          "County": "milwaukee",
+          "CountyCusts": 479380,
+          "Zip": "53172",
+          "ZipCusts": 10349,
+          "Region": "southeast wi",
+          "RegionCusts": 1075449
+        }
+      ]
+    },
+    {
+      "Latitude": 44.625354358983685,
+      "Longitude": -88.51044360245396,
+      "OffTime": "Dec 20, 4:41 p.m.",
+      "ETR": "Dec 20, 7:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 20, 6:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "shiocton",
+          "CityCusts": 2129,
+          "County": "shawano",
+          "CountyCusts": 8381,
+          "Zip": "54170",
+          "ZipCusts": 2130,
+          "Region": "fox valley wi",
+          "RegionCusts": 143915
         }
       ]
     }
