@@ -1,4 +1,120 @@
 {
-  "captured_at": "2026-12-21T13:33:44+00:00",
-  "events": []
+  "captured_at": "2026-12-21T21:50:30+00:00",
+  "events": [
+    {
+      "Latitude": 42.98722184788657,
+      "Longitude": -87.98588869933327,
+      "OffTime": "Dec 21, 2:42 p.m.",
+      "ETR": "Dec 21, 5:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 21, 3:40 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351366,
+          "County": "milwaukee",
+          "CountyCusts": 479425,
+          "Zip": "53219",
+          "ZipCusts": 17455,
+          "Region": "southeast wi",
+          "RegionCusts": 1075503
+        }
+      ]
+    },
+    {
+      "Latitude": 43.136972834302405,
+      "Longitude": -88.53753382429947,
+      "OffTime": "Dec 21, 11:26 a.m.",
+      "ETR": "Dec 21, 4:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 21, 3:40 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "oconomowoc",
+          "CityCusts": 8569,
+          "County": "waukesha",
+          "CountyCusts": 203951,
+          "Zip": "53066",
+          "ZipCusts": 8995,
+          "Region": "southeast wi",
+          "RegionCusts": 1075503
+        }
+      ]
+    },
+    {
+      "Latitude": 43.10450859094308,
+      "Longitude": -88.01372619681725,
+      "OffTime": "Dec 21, 3:38 p.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 21, 3:40 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351366,
+          "County": "milwaukee",
+          "CountyCusts": 479425,
+          "Zip": "53218",
+          "ZipCusts": 16940,
+          "Region": "southeast wi",
+          "RegionCusts": 1075503
+        }
+      ]
+    },
+    {
+      "Latitude": 43.045976310433524,
+      "Longitude": -87.91057435549232,
+      "OffTime": "Dec 21, 9:10 a.m.",
+      "ETR": "Dec 21, 5:00 p.m.",
+      "CrewStatus": "Specialized crew needed",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Dec 21, 3:40 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 4,
+          "City": "milwaukee",
+          "CityCusts": 351366,
+          "County": "milwaukee",
+          "CountyCusts": 479425,
+          "Zip": "53202",
+          "ZipCusts": 22374,
+          "Region": "southeast wi",
+          "RegionCusts": 1075503
+        }
+      ]
+    },
+    {
+      "Latitude": 44.33313809264938,
+      "Longitude": -88.35993958506558,
+      "OffTime": "Dec 21, 3:34 p.m.",
+      "ETR": "Dec 21, 6:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 21, 3:40 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "appleton",
+          "CityCusts": 63206,
+          "County": "outagamie",
+          "CountyCusts": 80536,
+          "Zip": "54913",
+          "ZipCusts": 14057,
+          "Region": "fox valley wi",
+          "RegionCusts": 143924
+        }
+      ]
+    }
+  ]
 }
