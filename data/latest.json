@@ -1,37 +1,14 @@
 {
-  "captured_at": "2026-12-22T17:19:25+00:00",
+  "captured_at": "2026-12-22T22:15:13+00:00",
   "events": [
     {
-      "Latitude": 43.0962106696694,
-      "Longitude": -87.9417965059996,
-      "OffTime": "Dec 22, 11:02 a.m.",
-      "ETR": "Dec 22, 2:00 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 22, 11:10 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 73,
-          "City": "milwaukee",
-          "CityCusts": 351461,
-          "County": "milwaukee",
-          "CountyCusts": 479524,
-          "Zip": "53209",
-          "ZipCusts": 23898,
-          "Region": "southeast wi",
-          "RegionCusts": 1075674
-        }
-      ]
-    },
-    {
-      "Latitude": 43.08515151603643,
-      "Longitude": -87.91965938875862,
-      "OffTime": "Dec 22, 10:35 a.m.",
-      "ETR": "Dec 22, 1:30 p.m.",
+      "Latitude": 43.01525279249092,
+      "Longitude": -87.9593772830225,
+      "OffTime": "Dec 22, 3:12 p.m.",
+      "ETR": "Dec 22, 6:00 p.m.",
       "CrewStatus": "On site",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 22, 11:10 a.m.",
+      "LastUpdated": "Dec 22, 4:10 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
@@ -40,8 +17,100 @@
           "CityCusts": 351461,
           "County": "milwaukee",
           "CountyCusts": 479524,
-          "Zip": "53212",
-          "ZipCusts": 17048,
+          "Zip": "53215",
+          "ZipCusts": 22254,
+          "Region": "southeast wi",
+          "RegionCusts": 1075674
+        }
+      ]
+    },
+    {
+      "Latitude": 42.67845628443552,
+      "Longitude": -88.27937752883906,
+      "OffTime": "Dec 22, 3:45 p.m.",
+      "ETR": "Dec 22, 6:30 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 22, 4:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "burlington",
+          "CityCusts": 15585,
+          "County": "racine",
+          "CountyCusts": 102963,
+          "Zip": "53105",
+          "ZipCusts": 15627,
+          "Region": "southeast wi",
+          "RegionCusts": 1075674
+        }
+      ]
+    },
+    {
+      "Latitude": 42.95898396101875,
+      "Longitude": -88.14087709320268,
+      "OffTime": "Dec 22, 12:27 p.m.",
+      "ETR": "Dec 22, 7:00 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 22, 4:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "new berlin",
+          "CityCusts": 20461,
+          "County": "waukesha",
+          "CountyCusts": 203991,
+          "Zip": "53146",
+          "ZipCusts": 3700,
+          "Region": "southeast wi",
+          "RegionCusts": 1075674
+        }
+      ]
+    },
+    {
+      "Latitude": 43.0386042727609,
+      "Longitude": -87.95281034514677,
+      "OffTime": "Dec 22, 3:11 p.m.",
+      "ETR": "Dec 22, 6:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 22, 4:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351461,
+          "County": "milwaukee",
+          "CountyCusts": 479524,
+          "Zip": "53208",
+          "ZipCusts": 15395,
+          "Region": "southeast wi",
+          "RegionCusts": 1075674
+        }
+      ]
+    },
+    {
+      "Latitude": 42.68036654330041,
+      "Longitude": -88.27969340146426,
+      "OffTime": "Dec 22, 3:54 p.m.",
+      "ETR": "Dec 22, 6:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 22, 4:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "burlington",
+          "CityCusts": 15585,
+          "County": "racine",
+          "CountyCusts": 102963,
+          "Zip": "53105",
+          "ZipCusts": 15627,
           "Region": "southeast wi",
           "RegionCusts": 1075674
         }
