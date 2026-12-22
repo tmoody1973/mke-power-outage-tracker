@@ -1,24 +1,47 @@
 {
-  "captured_at": "2026-12-22T02:57:11+00:00",
+  "captured_at": "2026-12-22T09:48:29+00:00",
   "events": [
     {
-      "Latitude": 43.06421515000555,
-      "Longitude": -87.89995566016249,
-      "OffTime": "Dec 21, 8:15 p.m.",
-      "ETR": "Dec 21, 11:00 p.m.",
-      "CrewStatus": "Awaiting Assignment",
+      "Latitude": 42.737470379177765,
+      "Longitude": -88.7323220681232,
+      "OffTime": "Dec 22, 2:36 a.m.",
+      "ETR": "Dec 22, 5:30 a.m.",
+      "CrewStatus": "On the way",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 21, 8:50 p.m.",
+      "LastUpdated": "Dec 22, 3:40 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351366,
-          "County": "milwaukee",
-          "CountyCusts": 479425,
-          "Zip": "53212",
-          "ZipCusts": 17044,
+          "AffectedCusts": 6,
+          "City": "whitewater",
+          "CityCusts": 9521,
+          "County": "walworth",
+          "CountyCusts": 24289,
+          "Zip": "53190",
+          "ZipCusts": 9524,
+          "Region": "southeast wi",
+          "RegionCusts": 1075503
+        }
+      ]
+    },
+    {
+      "Latitude": 43.218879243416005,
+      "Longitude": -88.70386113517786,
+      "OffTime": "Dec 21, 11:25 p.m.",
+      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
+      "CrewStatus": "On the way",
+      "Cause": "We Energies overhead line problem",
+      "LastUpdated": "Dec 22, 3:40 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 2,
+          "City": "watertown",
+          "CityCusts": 16267,
+          "County": "dodge",
+          "CountyCusts": 17229,
+          "Zip": "53098",
+          "ZipCusts": 6061,
           "Region": "southeast wi",
           "RegionCusts": 1075503
         }
