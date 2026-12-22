@@ -1,49 +1,49 @@
 {
-  "captured_at": "2026-12-22T09:48:29+00:00",
+  "captured_at": "2026-12-22T17:19:25+00:00",
   "events": [
     {
-      "Latitude": 42.737470379177765,
-      "Longitude": -88.7323220681232,
-      "OffTime": "Dec 22, 2:36 a.m.",
-      "ETR": "Dec 22, 5:30 a.m.",
-      "CrewStatus": "On the way",
+      "Latitude": 43.0962106696694,
+      "Longitude": -87.9417965059996,
+      "OffTime": "Dec 22, 11:02 a.m.",
+      "ETR": "Dec 22, 2:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 22, 3:40 a.m.",
+      "LastUpdated": "Dec 22, 11:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 6,
-          "City": "whitewater",
-          "CityCusts": 9521,
-          "County": "walworth",
-          "CountyCusts": 24289,
-          "Zip": "53190",
-          "ZipCusts": 9524,
+          "AffectedCusts": 73,
+          "City": "milwaukee",
+          "CityCusts": 351461,
+          "County": "milwaukee",
+          "CountyCusts": 479524,
+          "Zip": "53209",
+          "ZipCusts": 23898,
           "Region": "southeast wi",
-          "RegionCusts": 1075503
+          "RegionCusts": 1075674
         }
       ]
     },
     {
-      "Latitude": 43.218879243416005,
-      "Longitude": -88.70386113517786,
-      "OffTime": "Dec 21, 11:25 p.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
-      "CrewStatus": "On the way",
-      "Cause": "We Energies overhead line problem",
-      "LastUpdated": "Dec 22, 3:40 a.m.",
+      "Latitude": 43.08515151603643,
+      "Longitude": -87.91965938875862,
+      "OffTime": "Dec 22, 10:35 a.m.",
+      "ETR": "Dec 22, 1:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 22, 11:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 2,
-          "City": "watertown",
-          "CityCusts": 16267,
-          "County": "dodge",
-          "CountyCusts": 17229,
-          "Zip": "53098",
-          "ZipCusts": 6061,
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351461,
+          "County": "milwaukee",
+          "CountyCusts": 479524,
+          "Zip": "53212",
+          "ZipCusts": 17048,
           "Region": "southeast wi",
-          "RegionCusts": 1075503
+          "RegionCusts": 1075674
         }
       ]
     }
