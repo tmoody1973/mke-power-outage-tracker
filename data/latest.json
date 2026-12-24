@@ -1,239 +1,495 @@
 {
-  "captured_at": "2026-12-24T07:51:55+00:00",
+  "captured_at": "2026-12-24T15:16:08+00:00",
   "events": [
     {
-      "Latitude": 43.07233730564381,
-      "Longitude": -88.10580214452676,
-      "OffTime": "Dec 23, 11:10 p.m.",
-      "ETR": "Dec 24, 8:00 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
+      "Latitude": 43.20677082706094,
+      "Longitude": -87.92846538095392,
+      "OffTime": "Dec 24, 1:57 a.m.",
+      "ETR": "Dec 24, 11:00 a.m.",
+      "CrewStatus": "Specialized crew needed",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 184,
-          "City": "brookfield",
-          "CityCusts": 23473,
-          "County": "waukesha",
-          "CountyCusts": 203993,
-          "Zip": "53005",
-          "ZipCusts": 11568,
+          "AffectedCusts": 38,
+          "City": "mequon",
+          "CityCusts": 12376,
+          "County": "ozaukee",
+          "CountyCusts": 42885,
+          "Zip": "53092",
+          "ZipCusts": 11531,
           "Region": "southeast wi",
-          "RegionCusts": 1075677
+          "RegionCusts": 1075683
         }
       ]
     },
     {
-      "Latitude": 43.055063769697064,
-      "Longitude": -88.29548703054567,
-      "OffTime": "Dec 23, 11:47 p.m.",
-      "ETR": "Dec 24, 2:30 a.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
+      "Latitude": 42.95377274024847,
+      "Longitude": -88.02269305420779,
+      "OffTime": "Dec 24, 2:39 a.m.",
+      "ETR": "Dec 24, 10:00 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 5,
-          "City": "pewaukee",
-          "CityCusts": 14901,
-          "County": "waukesha",
-          "CountyCusts": 203993,
-          "Zip": "53072",
-          "ZipCusts": 14966,
-          "Region": "southeast wi",
-          "RegionCusts": 1075677
-        }
-      ]
-    },
-    {
-      "Latitude": 46.20233258238365,
-      "Longitude": -87.06260715128988,
-      "OffTime": "Dec 23, 10:41 p.m.",
-      "ETR": "Not yet determined",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "limestone",
-          "CityCusts": 56,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49818",
-          "ZipCusts": 133,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 8,
-          "City": "limestone",
-          "CityCusts": 56,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49851",
-          "ZipCusts": 10,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 4,
-          "City": "traunik",
-          "CityCusts": 48,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49890",
-          "ZipCusts": 6,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 12,
-          "City": "chatham",
-          "CityCusts": 13,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49816",
-          "ZipCusts": 58,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 44,
-          "City": "limestone",
-          "CityCusts": 56,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49816",
-          "ZipCusts": 58,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 44,
-          "City": "traunik",
-          "CityCusts": 48,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49891",
-          "ZipCusts": 260,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 1,
-          "City": "rapid river",
-          "CityCusts": 10,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49891",
-          "ZipCusts": 260,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 190,
-          "City": "trenary",
-          "CityCusts": 215,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49891",
-          "ZipCusts": 260,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 1,
-          "City": "limestone",
-          "CityCusts": 56,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49891",
-          "ZipCusts": 260,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        },
-        {
-          "AffectedCusts": 1,
-          "City": "trenary",
-          "CityCusts": 215,
-          "County": "alger",
-          "CountyCusts": 333,
-          "Zip": "49855",
-          "ZipCusts": 8,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
-        }
-      ]
-    },
-    {
-      "Latitude": 43.088695196810974,
-      "Longitude": -88.00686592455124,
-      "OffTime": "Dec 24, 12:29 a.m.",
-      "ETR": "Dec 24, 3:30 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1102,
           "City": "milwaukee",
-          "CityCusts": 351448,
+          "CityCusts": 351442,
           "County": "milwaukee",
-          "CountyCusts": 479512,
-          "Zip": "53216",
-          "ZipCusts": 14756,
+          "CountyCusts": 479504,
+          "Zip": "53228",
+          "ZipCusts": 8256,
           "Region": "southeast wi",
-          "RegionCusts": 1075677
+          "RegionCusts": 1075683
         },
         {
-          "AffectedCusts": 180,
-          "City": "milwaukee",
-          "CityCusts": 351448,
+          "AffectedCusts": 29,
+          "City": "greendale",
+          "CityCusts": 7127,
           "County": "milwaukee",
-          "CountyCusts": 479512,
-          "Zip": "53218",
-          "ZipCusts": 16936,
+          "CountyCusts": 479504,
+          "Zip": "53129",
+          "ZipCusts": 7126,
           "Region": "southeast wi",
-          "RegionCusts": 1075677
+          "RegionCusts": 1075683
+        },
+        {
+          "AffectedCusts": 2,
+          "City": "greenfield",
+          "CityCusts": 12580,
+          "County": "milwaukee",
+          "CountyCusts": 479504,
+          "Zip": "53228",
+          "ZipCusts": 8256,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
         },
         {
           "AffectedCusts": 1,
           "City": "milwaukee",
-          "CityCusts": 351448,
+          "CityCusts": 351442,
           "County": "milwaukee",
-          "CountyCusts": 479512,
+          "CountyCusts": 479504,
           "Zip": "53220",
-          "ZipCusts": 13705,
+          "ZipCusts": 13703,
           "Region": "southeast wi",
-          "RegionCusts": 1075677
+          "RegionCusts": 1075683
         }
       ]
     },
     {
-      "Latitude": 44.27005236677933,
-      "Longitude": -88.40440157802792,
-      "OffTime": "Dec 24, 1:16 a.m.",
-      "ETR": "Dec 24, 4:00 a.m.",
+      "Latitude": 43.143860732628255,
+      "Longitude": -88.17413131258064,
+      "OffTime": "Dec 24, 2:48 a.m.",
+      "ETR": "Dec 24, 9:30 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Tree contact with We Energies equipment",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 23,
+          "City": "menomonee fls",
+          "CityCusts": 15569,
+          "County": "waukesha",
+          "CountyCusts": 203991,
+          "Zip": "53051",
+          "ZipCusts": 21617,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        },
+        {
+          "AffectedCusts": 1,
+          "City": "menomonee falls",
+          "CityCusts": 6064,
+          "County": "waukesha",
+          "CountyCusts": 203991,
+          "Zip": "53051",
+          "ZipCusts": 21617,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 42.80932821810182,
+      "Longitude": -87.8022805051181,
+      "OffTime": "Dec 24, 9:03 a.m.",
+      "ETR": "Dec 24, 12:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "racine",
+          "CityCusts": 59019,
+          "County": "racine",
+          "CountyCusts": 102969,
+          "Zip": "53402",
+          "ZipCusts": 15980,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 42.55811770838551,
+      "Longitude": -87.8391754859437,
+      "OffTime": "Dec 24, 8:54 a.m.",
+      "ETR": "Dec 24, 11:30 a.m.",
       "CrewStatus": "On the way",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "kenosha",
+          "CityCusts": 54315,
+          "County": "kenosha",
+          "CountyCusts": 80509,
+          "Zip": "53143",
+          "ZipCusts": 10235,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 43.06540440726824,
+      "Longitude": -88.14602436131932,
+      "OffTime": "Dec 24, 2:24 a.m.",
+      "ETR": "Dec 24, 10:00 a.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 38,
+          "City": "brookfield",
+          "CityCusts": 23475,
+          "County": "waukesha",
+          "CountyCusts": 203991,
+          "Zip": "53045",
+          "ZipCusts": 11852,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 43.07856009832082,
+      "Longitude": -87.90205380774138,
+      "OffTime": "Dec 24, 1:53 a.m.",
+      "ETR": "Dec 24, 10:00 a.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "We Energies overhead line problem",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 6,
+          "City": "milwaukee",
+          "CityCusts": 351442,
+          "County": "milwaukee",
+          "CountyCusts": 479504,
+          "Zip": "53212",
+          "ZipCusts": 17034,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 43.08834389235595,
+      "Longitude": -88.0037088144553,
+      "OffTime": "Dec 24, 12:29 a.m.",
+      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 2,
+          "City": "milwaukee",
+          "CityCusts": 351442,
+          "County": "milwaukee",
+          "CountyCusts": 479504,
+          "Zip": "53216",
+          "ZipCusts": 14762,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 44.49650193013415,
+      "Longitude": -88.55376086198852,
+      "OffTime": "Dec 24, 8:54 a.m.",
+      "ETR": "Dec 24, 11:30 a.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "shiocton",
+          "CityCusts": 2129,
+          "County": "outagamie",
+          "CountyCusts": 80541,
+          "Zip": "54170",
+          "ZipCusts": 2130,
+          "Region": "fox valley wi",
+          "RegionCusts": 143929
+        }
+      ]
+    },
+    {
+      "Latitude": 44.24046995670689,
+      "Longitude": -88.40424972850501,
+      "OffTime": "Dec 24, 6:06 a.m.",
+      "ETR": "Dec 24, 12:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "We Energies overhead line problem",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
           "City": "appleton",
-          "CityCusts": 63206,
+          "CityCusts": 63211,
+          "County": "winnebago",
+          "CountyCusts": 27790,
+          "Zip": "54915",
+          "ZipCusts": 20222,
+          "Region": "fox valley wi",
+          "RegionCusts": 143929
+        }
+      ]
+    },
+    {
+      "Latitude": 44.5975249275376,
+      "Longitude": -88.4883162957318,
+      "OffTime": "Dec 24, 5:56 a.m.",
+      "ETR": "Dec 24, 10:30 a.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 3,
+          "City": "bonduel",
+          "CityCusts": 2058,
+          "County": "shawano",
+          "CountyCusts": 8383,
+          "Zip": "54107",
+          "ZipCusts": 2062,
+          "Region": "fox valley wi",
+          "RegionCusts": 143929
+        }
+      ]
+    },
+    {
+      "Latitude": 43.417416955511776,
+      "Longitude": -88.17825124492882,
+      "OffTime": "Dec 24, 7:44 a.m.",
+      "ETR": "Dec 24, 12:00 p.m.",
+      "CrewStatus": "Specialized crew needed",
+      "Cause": "",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "west bend",
+          "CityCusts": 26130,
+          "County": "washington",
+          "CountyCusts": 61754,
+          "Zip": "53090",
+          "ZipCusts": 10559,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        },
+        {
+          "AffectedCusts": 184,
+          "City": "west bend",
+          "CityCusts": 26130,
+          "County": "washington",
+          "CountyCusts": 61754,
+          "Zip": "53095",
+          "ZipCusts": 15602,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 43.44668201008509,
+      "Longitude": -88.17795377177536,
+      "OffTime": "Dec 24, 5:45 a.m.",
+      "ETR": "Dec 24, 11:30 a.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 16,
+          "City": "west bend",
+          "CityCusts": 26130,
+          "County": "washington",
+          "CountyCusts": 61754,
+          "Zip": "53090",
+          "ZipCusts": 10559,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 45.830200653771904,
+      "Longitude": -88.06014864262136,
+      "OffTime": "Dec 24, 2:46 a.m.",
+      "ETR": "Dec 24, 12:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "We Energies fuse problem",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 11,
+          "City": "iron mountain",
+          "CityCusts": 7099,
+          "County": "dickinson",
+          "CountyCusts": 14108,
+          "Zip": "49801",
+          "ZipCusts": 7101,
+          "Region": "upper peninsula mi",
+          "RegionCusts": 41510
+        }
+      ]
+    },
+    {
+      "Latitude": 44.28064226676142,
+      "Longitude": -88.39077717002768,
+      "OffTime": "Dec 24, 9:01 a.m.",
+      "ETR": "Dec 24, 12:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "appleton",
+          "CityCusts": 63211,
           "County": "outagamie",
-          "CountyCusts": 80538,
+          "CountyCusts": 80541,
           "Zip": "54911",
           "ZipCusts": 13374,
           "Region": "fox valley wi",
-          "RegionCusts": 143927
+          "RegionCusts": 143929
+        }
+      ]
+    },
+    {
+      "Latitude": 43.55830700449242,
+      "Longitude": -88.22064262218609,
+      "OffTime": "Dec 24, 7:12 a.m.",
+      "ETR": "Dec 24, 11:30 a.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 79,
+          "City": "campbellsport",
+          "CityCusts": 3472,
+          "County": "fond du lac",
+          "CountyCusts": 6966,
+          "Zip": "53010",
+          "ZipCusts": 3470,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 42.58018077851846,
+      "Longitude": -88.22645468522454,
+      "OffTime": "Dec 24, 7:51 a.m.",
+      "ETR": "Dec 24, 12:30 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "burlington",
+          "CityCusts": 15588,
+          "County": "kenosha",
+          "CountyCusts": 80509,
+          "Zip": "53105",
+          "ZipCusts": 15630,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 43.05475419123504,
+      "Longitude": -87.9881438008881,
+      "OffTime": "Dec 24, 8:58 a.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351442,
+          "County": "milwaukee",
+          "CountyCusts": 479504,
+          "Zip": "53208",
+          "ZipCusts": 15387,
+          "Region": "southeast wi",
+          "RegionCusts": 1075683
+        }
+      ]
+    },
+    {
+      "Latitude": 44.17688738473289,
+      "Longitude": -88.4745441580694,
+      "OffTime": "Dec 24, 6:27 a.m.",
+      "ETR": "Dec 24, 9:30 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "neenah",
+          "CityCusts": 21445,
+          "County": "winnebago",
+          "CountyCusts": 27790,
+          "Zip": "54956",
+          "ZipCusts": 21439,
+          "Region": "fox valley wi",
+          "RegionCusts": 143929
         }
       ]
     },
@@ -241,102 +497,22 @@
       "Latitude": 43.06960637254469,
       "Longitude": -88.0897832267982,
       "OffTime": "Dec 24, 12:42 a.m.",
-      "ETR": "Dec 24, 3:30 a.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
+      "ETR": "Dec 24, 1:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Tree contact with utility equipment",
+      "LastUpdated": "Dec 24, 9:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 4,
           "City": "brookfield",
-          "CityCusts": 23473,
+          "CityCusts": 23475,
           "County": "waukesha",
-          "CountyCusts": 203993,
+          "CountyCusts": 203991,
           "Zip": "53005",
-          "ZipCusts": 11568,
+          "ZipCusts": 11569,
           "Region": "southeast wi",
-          "RegionCusts": 1075677
-        }
-      ]
-    },
-    {
-      "Latitude": 43.02510791906945,
-      "Longitude": -88.04684553381655,
-      "OffTime": "Dec 24, 12:13 a.m.",
-      "ETR": "Dec 24, 3:00 a.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 4,
-          "City": "west allis",
-          "CityCusts": 15126,
-          "County": "milwaukee",
-          "CountyCusts": 479512,
-          "Zip": "53214",
-          "ZipCusts": 19853,
-          "Region": "southeast wi",
-          "RegionCusts": 1075677
-        },
-        {
-          "AffectedCusts": 6,
-          "City": "milwaukee",
-          "CityCusts": 351448,
-          "County": "milwaukee",
-          "CountyCusts": 479512,
-          "Zip": "53214",
-          "ZipCusts": 19853,
-          "Region": "southeast wi",
-          "RegionCusts": 1075677
-        }
-      ]
-    },
-    {
-      "Latitude": 43.05062736406462,
-      "Longitude": -88.38329003327827,
-      "OffTime": "Dec 24, 1:22 a.m.",
-      "ETR": "Dec 24, 4:00 a.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 7,
-          "City": "delafield",
-          "CityCusts": 4306,
-          "County": "waukesha",
-          "CountyCusts": 203993,
-          "Zip": "53018",
-          "ZipCusts": 4248,
-          "Region": "southeast wi",
-          "RegionCusts": 1075677
-        }
-      ]
-    },
-    {
-      "Latitude": 44.21608930719882,
-      "Longitude": -88.41352727491054,
-      "OffTime": "Dec 23, 11:56 p.m.",
-      "ETR": "Dec 24, 2:30 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 1:50 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 12,
-          "City": "menasha",
-          "CityCusts": 4822,
-          "County": "winnebago",
-          "CountyCusts": 27792,
-          "Zip": "54952",
-          "ZipCusts": 4835,
-          "Region": "fox valley wi",
-          "RegionCusts": 143927
+          "RegionCusts": 1075683
         }
       ]
     }
