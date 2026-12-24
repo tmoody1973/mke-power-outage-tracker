@@ -1,47 +1,70 @@
 {
-  "captured_at": "2026-12-23T21:19:42+00:00",
+  "captured_at": "2026-12-24T01:37:46+00:00",
   "events": [
     {
-      "Latitude": 46.0639619409941,
-      "Longitude": -89.08667543369984,
-      "OffTime": "Dec 23, 1:04 p.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
-      "CrewStatus": "Assigned",
-      "Cause": "Squirrel contact with equipment",
-      "LastUpdated": "Dec 23, 3:10 p.m.",
+      "Latitude": 42.74848787808647,
+      "Longitude": -87.80178932359577,
+      "OffTime": "Dec 23, 6:30 p.m.",
+      "ETR": "Dec 23, 9:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 23, 7:30 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 2,
-          "City": "phelps",
-          "CityCusts": 2062,
-          "County": "vilas",
-          "CountyCusts": 6285,
-          "Zip": "54554",
-          "ZipCusts": 2056,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41510
+          "AffectedCusts": 13,
+          "City": "racine",
+          "CityCusts": 59020,
+          "County": "racine",
+          "CountyCusts": 102966,
+          "Zip": "53404",
+          "ZipCusts": 7240,
+          "Region": "southeast wi",
+          "RegionCusts": 1075677
         }
       ]
     },
     {
-      "Latitude": 43.17202027692708,
-      "Longitude": -88.10475195168259,
-      "OffTime": "Dec 23, 2:54 p.m.",
-      "ETR": "Dec 23, 5:30 p.m.",
-      "CrewStatus": "On the way",
+      "Latitude": 42.74935622626276,
+      "Longitude": -87.802929148501,
+      "OffTime": "Dec 23, 6:53 p.m.",
+      "ETR": "Dec 23, 9:30 p.m.",
+      "CrewStatus": "Assigned",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 23, 3:10 p.m.",
+      "LastUpdated": "Dec 23, 7:30 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "menomonee fls",
-          "CityCusts": 15569,
-          "County": "waukesha",
-          "CountyCusts": 203993,
-          "Zip": "53051",
-          "ZipCusts": 21617,
+          "City": "racine",
+          "CityCusts": 59020,
+          "County": "racine",
+          "CountyCusts": 102966,
+          "Zip": "53404",
+          "ZipCusts": 7240,
+          "Region": "southeast wi",
+          "RegionCusts": 1075677
+        }
+      ]
+    },
+    {
+      "Latitude": 42.750064243038054,
+      "Longitude": -87.80256567619577,
+      "OffTime": "Dec 23, 6:57 p.m.",
+      "ETR": "Dec 23, 10:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 23, 7:30 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "racine",
+          "CityCusts": 59020,
+          "County": "racine",
+          "CountyCusts": 102966,
+          "Zip": "53404",
+          "ZipCusts": 7240,
           "Region": "southeast wi",
           "RegionCusts": 1075677
         }
