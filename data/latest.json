@@ -1,24 +1,47 @@
 {
-  "captured_at": "2026-12-25T14:47:40+00:00",
+  "captured_at": "2026-12-25T20:20:11+00:00",
   "events": [
     {
-      "Latitude": 42.7845669486712,
-      "Longitude": -87.84162653385012,
-      "OffTime": "Dec 25, 1:00 a.m.",
-      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
-      "CrewStatus": "On site",
-      "Cause": "Vehicle accident",
-      "LastUpdated": "Dec 25, 8:40 a.m.",
+      "Latitude": 42.54676728296157,
+      "Longitude": -87.86388823867293,
+      "OffTime": "Dec 25, 11:50 a.m.",
+      "ETR": "Dec 25, 4:00 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 25, 2:10 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 6,
+          "AffectedCusts": 1,
+          "City": "kenosha",
+          "CityCusts": 54311,
+          "County": "kenosha",
+          "CountyCusts": 80504,
+          "Zip": "53142",
+          "ZipCusts": 15156,
+          "Region": "southeast wi",
+          "RegionCusts": 1075638
+        }
+      ]
+    },
+    {
+      "Latitude": 42.65344646865103,
+      "Longitude": -87.81219492082298,
+      "OffTime": "Dec 25, 1:14 p.m.",
+      "ETR": "Dec 25, 4:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 25, 2:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
           "City": "racine",
           "CityCusts": 59017,
-          "County": "racine",
-          "CountyCusts": 102965,
-          "Zip": "53402",
-          "ZipCusts": 15979,
+          "County": "kenosha",
+          "CountyCusts": 80504,
+          "Zip": "53403",
+          "ZipCusts": 14392,
           "Region": "southeast wi",
           "RegionCusts": 1075638
         }
