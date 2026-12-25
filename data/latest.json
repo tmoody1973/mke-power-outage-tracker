@@ -1,104 +1,47 @@
 {
-  "captured_at": "2026-12-25T00:50:27+00:00",
+  "captured_at": "2026-12-25T07:14:29+00:00",
   "events": [
     {
-      "Latitude": 43.114431431482465,
-      "Longitude": -88.18037060580743,
-      "OffTime": "Dec 24, 6:02 p.m.",
-      "ETR": "Dec 24, 10:30 p.m.",
-      "CrewStatus": "On site",
+      "Latitude": 42.7845669486712,
+      "Longitude": -87.84162653385012,
+      "OffTime": "Dec 25, 1:00 a.m.",
+      "ETR": "Dec 25, 4:00 a.m.",
+      "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 6:40 p.m.",
+      "LastUpdated": "Dec 25, 1:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "menomonee fls",
-          "CityCusts": 15569,
-          "County": "waukesha",
-          "CountyCusts": 203991,
-          "Zip": "53051",
-          "ZipCusts": 21617,
+          "AffectedCusts": 6,
+          "City": "racine",
+          "CityCusts": 59019,
+          "County": "racine",
+          "CountyCusts": 102969,
+          "Zip": "53402",
+          "ZipCusts": 15980,
           "Region": "southeast wi",
           "RegionCusts": 1075683
         }
       ]
     },
     {
-      "Latitude": 43.13452336157004,
-      "Longitude": -88.04339641072018,
-      "OffTime": "Dec 24, 2:34 p.m.",
-      "ETR": "Dec 24, 7:00 p.m.",
+      "Latitude": 43.01728494801961,
+      "Longitude": -88.15805625947453,
+      "OffTime": "Dec 24, 9:36 p.m.",
+      "ETR": "Dec 25, 1:30 a.m.",
       "CrewStatus": "On site",
-      "Cause": "Vehicle accident",
-      "LastUpdated": "Dec 24, 6:40 p.m.",
+      "Cause": "Transformer problem",
+      "LastUpdated": "Dec 25, 1:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 2,
-          "City": "milwaukee",
-          "CityCusts": 351442,
-          "County": "milwaukee",
-          "CountyCusts": 479504,
-          "Zip": "53225",
-          "ZipCusts": 12003,
-          "Region": "southeast wi",
-          "RegionCusts": 1075683
-        },
-        {
-          "AffectedCusts": 11,
-          "City": "milwaukee",
-          "CityCusts": 351442,
-          "County": "milwaukee",
-          "CountyCusts": 479504,
-          "Zip": "53224",
-          "ZipCusts": 9496,
-          "Region": "southeast wi",
-          "RegionCusts": 1075683
-        }
-      ]
-    },
-    {
-      "Latitude": 42.57081467204707,
-      "Longitude": -87.8361492872683,
-      "OffTime": "Dec 24, 12:55 p.m.",
-      "ETR": "Dec 24, 8:00 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "We Energies overhead line problem",
-      "LastUpdated": "Dec 24, 6:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "kenosha",
-          "CityCusts": 54315,
-          "County": "kenosha",
-          "CountyCusts": 80509,
-          "Zip": "53143",
-          "ZipCusts": 10235,
-          "Region": "southeast wi",
-          "RegionCusts": 1075683
-        }
-      ]
-    },
-    {
-      "Latitude": 43.01194955938501,
-      "Longitude": -87.937615750703,
-      "OffTime": "Dec 24, 5:50 p.m.",
-      "ETR": "Dec 24, 8:30 p.m.",
-      "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 24, 6:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351442,
-          "County": "milwaukee",
-          "CountyCusts": 479504,
-          "Zip": "53204",
-          "ZipCusts": 17569,
+          "City": "brookfield",
+          "CityCusts": 23475,
+          "County": "waukesha",
+          "CountyCusts": 203991,
+          "Zip": "53045",
+          "ZipCusts": 11852,
           "Region": "southeast wi",
           "RegionCusts": 1075683
         }
