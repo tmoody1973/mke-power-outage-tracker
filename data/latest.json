@@ -1,37 +1,14 @@
 {
-  "captured_at": "2026-12-25T20:20:11+00:00",
+  "captured_at": "2026-12-26T00:21:15+00:00",
   "events": [
-    {
-      "Latitude": 42.54676728296157,
-      "Longitude": -87.86388823867293,
-      "OffTime": "Dec 25, 11:50 a.m.",
-      "ETR": "Dec 25, 4:00 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 25, 2:10 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "kenosha",
-          "CityCusts": 54311,
-          "County": "kenosha",
-          "CountyCusts": 80504,
-          "Zip": "53142",
-          "ZipCusts": 15156,
-          "Region": "southeast wi",
-          "RegionCusts": 1075638
-        }
-      ]
-    },
     {
       "Latitude": 42.65344646865103,
       "Longitude": -87.81219492082298,
       "OffTime": "Dec 25, 1:14 p.m.",
-      "ETR": "Dec 25, 4:00 p.m.",
-      "CrewStatus": "Awaiting Assignment",
+      "ETR": "Dec 25, 7:00 p.m.",
+      "CrewStatus": "On site",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 25, 2:10 p.m.",
+      "LastUpdated": "Dec 25, 6:20 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
@@ -42,6 +19,29 @@
           "CountyCusts": 80504,
           "Zip": "53403",
           "ZipCusts": 14392,
+          "Region": "southeast wi",
+          "RegionCusts": 1075638
+        }
+      ]
+    },
+    {
+      "Latitude": 43.02784397840023,
+      "Longitude": -88.15364838676007,
+      "OffTime": "Dec 25, 5:35 p.m.",
+      "ETR": "Dec 25, 8:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 25, 6:20 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "brookfield",
+          "CityCusts": 23474,
+          "County": "waukesha",
+          "CountyCusts": 203984,
+          "Zip": "53045",
+          "ZipCusts": 11851,
           "Region": "southeast wi",
           "RegionCusts": 1075638
         }
