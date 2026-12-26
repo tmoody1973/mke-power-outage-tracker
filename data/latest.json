@@ -1,4 +1,51 @@
 {
-  "captured_at": "2026-12-26T06:21:55+00:00",
-  "events": []
+  "captured_at": "2026-12-26T13:32:06+00:00",
+  "events": [
+    {
+      "Latitude": 43.413054726099475,
+      "Longitude": -88.17116390263632,
+      "OffTime": "Dec 26, 3:39 a.m.",
+      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 26, 7:30 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 95,
+          "City": "west bend",
+          "CityCusts": 26130,
+          "County": "washington",
+          "CountyCusts": 61753,
+          "Zip": "53095",
+          "ZipCusts": 15602,
+          "Region": "southeast wi",
+          "RegionCusts": 1075638
+        }
+      ]
+    },
+    {
+      "Latitude": 43.42540195007808,
+      "Longitude": -88.17628094757616,
+      "OffTime": "Dec 26, 7:28 a.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 26, 7:30 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "west bend",
+          "CityCusts": 26130,
+          "County": "washington",
+          "CountyCusts": 61753,
+          "Zip": "53095",
+          "ZipCusts": 15602,
+          "Region": "southeast wi",
+          "RegionCusts": 1075638
+        }
+      ]
+    }
+  ]
 }
