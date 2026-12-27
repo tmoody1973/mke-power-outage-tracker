@@ -1,4 +1,28 @@
 {
-  "captured_at": "2026-12-27T07:38:38+00:00",
-  "events": []
+  "captured_at": "2026-12-27T14:47:32+00:00",
+  "events": [
+    {
+      "Latitude": 42.758908544069804,
+      "Longitude": -88.16331705328491,
+      "OffTime": "Dec 27, 8:06 a.m.",
+      "ETR": "Dec 27, 11:00 a.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 27, 8:40 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 2,
+          "City": "waterford",
+          "CityCusts": 7640,
+          "County": "racine",
+          "CountyCusts": 102965,
+          "Zip": "53185",
+          "ZipCusts": 9943,
+          "Region": "southeast wi",
+          "RegionCusts": 1075638
+        }
+      ]
+    }
+  ]
 }
