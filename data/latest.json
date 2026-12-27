@@ -1,26 +1,118 @@
 {
-  "captured_at": "2026-12-27T14:47:32+00:00",
+  "captured_at": "2026-12-27T19:19:26+00:00",
   "events": [
     {
-      "Latitude": 42.758908544069804,
-      "Longitude": -88.16331705328491,
-      "OffTime": "Dec 27, 8:06 a.m.",
-      "ETR": "Dec 27, 11:00 a.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 27, 8:40 a.m.",
+      "Latitude": 43.59311072606505,
+      "Longitude": -88.1247298950216,
+      "OffTime": "Dec 27, 8:47 a.m.",
+      "ETR": "Reassessing\u00a0\u2013\u00a0Outage may require multiple crews. New ETR will post when necessary resources arrive on site to complete restoration.",
+      "CrewStatus": "On site",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 27, 1:10 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 2,
-          "City": "waterford",
-          "CityCusts": 7640,
-          "County": "racine",
-          "CountyCusts": 102965,
-          "Zip": "53185",
-          "ZipCusts": 9943,
+          "AffectedCusts": 1,
+          "City": "kewaskum",
+          "CityCusts": 4421,
+          "County": "sheboygan",
+          "CountyCusts": 14282,
+          "Zip": "53040",
+          "ZipCusts": 4427,
           "Region": "southeast wi",
           "RegionCusts": 1075638
+        }
+      ]
+    },
+    {
+      "Latitude": 43.41128221528314,
+      "Longitude": -88.16927691029703,
+      "OffTime": "Dec 27, 10:50 a.m.",
+      "ETR": "Dec 27, 1:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 27, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "west bend",
+          "CityCusts": 26130,
+          "County": "washington",
+          "CountyCusts": 61753,
+          "Zip": "53095",
+          "ZipCusts": 15602,
+          "Region": "southeast wi",
+          "RegionCusts": 1075638
+        }
+      ]
+    },
+    {
+      "Latitude": 43.08798556805069,
+      "Longitude": -87.97482078005446,
+      "OffTime": "Dec 27, 12:58 p.m.",
+      "ETR": "Dec 27, 4:00 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 27, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351416,
+          "County": "milwaukee",
+          "CountyCusts": 479478,
+          "Zip": "53216",
+          "ZipCusts": 14759,
+          "Region": "southeast wi",
+          "RegionCusts": 1075638
+        }
+      ]
+    },
+    {
+      "Latitude": 43.07263812488608,
+      "Longitude": -88.02133227404249,
+      "OffTime": "Dec 27, 12:17 p.m.",
+      "ETR": "Dec 27, 3:00 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 27, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351416,
+          "County": "milwaukee",
+          "CountyCusts": 479478,
+          "Zip": "53222",
+          "ZipCusts": 13577,
+          "Region": "southeast wi",
+          "RegionCusts": 1075638
+        }
+      ]
+    },
+    {
+      "Latitude": 45.849923630796816,
+      "Longitude": -87.99092867720393,
+      "OffTime": "Dec 27, 12:30 p.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 27, 1:10 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 105,
+          "City": "iron mountain",
+          "CityCusts": 7099,
+          "County": "dickinson",
+          "CountyCusts": 14108,
+          "Zip": "49801",
+          "ZipCusts": 7101,
+          "Region": "upper peninsula mi",
+          "RegionCusts": 41508
         }
       ]
     }
