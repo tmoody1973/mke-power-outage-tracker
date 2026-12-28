@@ -1,49 +1,26 @@
 {
-  "captured_at": "2026-12-28T02:49:55+00:00",
+  "captured_at": "2026-12-28T10:39:04+00:00",
   "events": [
     {
-      "Latitude": 42.76766091173,
-      "Longitude": -88.21676539341611,
-      "OffTime": "Dec 27, 6:52 p.m.",
-      "ETR": "Dec 27, 9:30 p.m.",
+      "Latitude": 43.36235459241466,
+      "Longitude": -88.31856000588714,
+      "OffTime": "Dec 28, 2:14 a.m.",
+      "ETR": "Dec 28, 7:00 a.m.",
       "CrewStatus": "On site",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 27, 8:40 p.m.",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 28, 4:30 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "waterford",
-          "CityCusts": 7640,
-          "County": "racine",
-          "CountyCusts": 102965,
-          "Zip": "53185",
-          "ZipCusts": 9943,
+          "AffectedCusts": 2,
+          "City": "hartford",
+          "CityCusts": 4255,
+          "County": "washington",
+          "CountyCusts": 61753,
+          "Zip": "53027",
+          "ZipCusts": 4261,
           "Region": "southeast wi",
           "RegionCusts": 1075638
-        }
-      ]
-    },
-    {
-      "Latitude": 44.2616309811237,
-      "Longitude": -88.3739561075077,
-      "OffTime": "Dec 27, 8:29 p.m.",
-      "ETR": "Dec 27, 11:30 p.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 27, 8:40 p.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "appleton",
-          "CityCusts": 63210,
-          "County": "outagamie",
-          "CountyCusts": 80542,
-          "Zip": "54915",
-          "ZipCusts": 20220,
-          "Region": "fox valley wi",
-          "RegionCusts": 143927
         }
       ]
     }
