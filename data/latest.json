@@ -1,26 +1,118 @@
 {
-  "captured_at": "2026-12-28T10:39:04+00:00",
+  "captured_at": "2026-12-28T21:08:41+00:00",
   "events": [
     {
-      "Latitude": 43.36235459241466,
-      "Longitude": -88.31856000588714,
-      "OffTime": "Dec 28, 2:14 a.m.",
-      "ETR": "Dec 28, 7:00 a.m.",
-      "CrewStatus": "On site",
+      "Latitude": 42.971219187261596,
+      "Longitude": -88.01731736475772,
+      "OffTime": "Dec 28, 1:54 p.m.",
+      "ETR": "Dec 28, 4:30 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 28, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351417,
+          "County": "milwaukee",
+          "CountyCusts": 479479,
+          "Zip": "53220",
+          "ZipCusts": 13703,
+          "Region": "southeast wi",
+          "RegionCusts": 1075641
+        }
+      ]
+    },
+    {
+      "Latitude": 43.396164385285594,
+      "Longitude": -88.11237114393279,
+      "OffTime": "Dec 28, 2:57 p.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 28, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "west bend",
+          "CityCusts": 26130,
+          "County": "washington",
+          "CountyCusts": 61753,
+          "Zip": "53095",
+          "ZipCusts": 15602,
+          "Region": "southeast wi",
+          "RegionCusts": 1075641
+        }
+      ]
+    },
+    {
+      "Latitude": 43.09169604368493,
+      "Longitude": -88.04161669459668,
+      "OffTime": "Dec 28, 1:11 p.m.",
+      "ETR": "Dec 28, 7:00 p.m.",
+      "CrewStatus": "Assigned",
       "Cause": "Underground cable problem",
-      "LastUpdated": "Dec 28, 4:30 a.m.",
+      "LastUpdated": "Dec 28, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 14,
+          "City": "milwaukee",
+          "CityCusts": 351417,
+          "County": "milwaukee",
+          "CountyCusts": 479479,
+          "Zip": "53222",
+          "ZipCusts": 13577,
+          "Region": "southeast wi",
+          "RegionCusts": 1075641
+        }
+      ]
+    },
+    {
+      "Latitude": 43.020262176633366,
+      "Longitude": -88.40483606972892,
+      "OffTime": "Dec 28, 11:55 a.m.",
+      "ETR": "Dec 28, 4:00 p.m.",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 28, 3:00 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 2,
-          "City": "hartford",
-          "CityCusts": 4255,
-          "County": "washington",
-          "CountyCusts": 61753,
-          "Zip": "53027",
-          "ZipCusts": 4261,
+          "City": "delafield",
+          "CityCusts": 4306,
+          "County": "waukesha",
+          "CountyCusts": 203984,
+          "Zip": "53018",
+          "ZipCusts": 4248,
           "Region": "southeast wi",
-          "RegionCusts": 1075638
+          "RegionCusts": 1075641
+        }
+      ]
+    },
+    {
+      "Latitude": 43.03071145692706,
+      "Longitude": -88.09090562012977,
+      "OffTime": "Dec 28, 12:32 p.m.",
+      "ETR": "Dec 28, 6:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Dec 28, 3:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "brookfield",
+          "CityCusts": 23474,
+          "County": "waukesha",
+          "CountyCusts": 203984,
+          "Zip": "53005",
+          "ZipCusts": 11569,
+          "Region": "southeast wi",
+          "RegionCusts": 1075641
         }
       ]
     }
