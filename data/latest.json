@@ -1,4 +1,62 @@
 {
-  "captured_at": "2026-12-29T11:39:36+00:00",
-  "events": []
+  "captured_at": "2026-12-29T19:07:38+00:00",
+  "events": [
+    {
+      "Latitude": 42.90280185832434,
+      "Longitude": -88.37706949028792,
+      "OffTime": "Dec 29, 10:03 a.m.",
+      "ETR": "Dec 29, 3:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Third-party damage",
+      "LastUpdated": "Dec 29, 1:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "mukwonago",
+          "CityCusts": 9948,
+          "County": "waukesha",
+          "CountyCusts": 203993,
+          "Zip": "53149",
+          "ZipCusts": 9964,
+          "Region": "southeast wi",
+          "RegionCusts": 1075695
+        }
+      ]
+    },
+    {
+      "Latitude": 43.04255197633613,
+      "Longitude": -87.99671036422839,
+      "OffTime": "Dec 29, 12:22 p.m.",
+      "ETR": "Dec 29, 3:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "We Energies overhead line problem",
+      "LastUpdated": "Dec 29, 1:00 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "wauwatosa",
+          "CityCusts": 10662,
+          "County": "milwaukee",
+          "CountyCusts": 479506,
+          "Zip": "53213",
+          "ZipCusts": 13874,
+          "Region": "southeast wi",
+          "RegionCusts": 1075695
+        },
+        {
+          "AffectedCusts": 13,
+          "City": "milwaukee",
+          "CityCusts": 351440,
+          "County": "milwaukee",
+          "CountyCusts": 479506,
+          "Zip": "53213",
+          "ZipCusts": 13874,
+          "Region": "southeast wi",
+          "RegionCusts": 1075695
+        }
+      ]
+    }
+  ]
 }
