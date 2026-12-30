@@ -1,47 +1,69 @@
 {
-  "captured_at": "2026-12-30T00:32:19+00:00",
+  "captured_at": "2026-12-30T07:16:21+00:00",
   "events": [
     {
-      "Latitude": 42.90573201530418,
-      "Longitude": -87.90428492244894,
-      "OffTime": "Dec 29, 6:05 p.m.",
-      "ETR": "Dec 29, 9:00 p.m.",
-      "CrewStatus": "Assigned",
+      "Latitude": 43.36678093680751,
+      "Longitude": -88.04081221522124,
+      "OffTime": "Dec 29, 10:48 p.m.",
+      "ETR": "Dec 30, 1:30 a.m.",
+      "CrewStatus": "On site",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 29, 6:30 p.m.",
+      "LastUpdated": "Dec 30, 1:10 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "oak creek",
-          "CityCusts": 19961,
-          "County": "milwaukee",
-          "CountyCusts": 479506,
-          "Zip": "53154",
-          "ZipCusts": 19953,
+          "AffectedCusts": 12,
+          "City": "west bend",
+          "CityCusts": 26130,
+          "County": "ozaukee",
+          "CountyCusts": 42890,
+          "Zip": "53095",
+          "ZipCusts": 15602,
           "Region": "southeast wi",
           "RegionCusts": 1075695
         }
       ]
     },
     {
-      "Latitude": 43.06880394008632,
-      "Longitude": -87.91769111080579,
-      "OffTime": "Dec 29, 6:05 p.m.",
-      "ETR": "Dec 29, 9:00 p.m.",
-      "CrewStatus": "Assigned",
+      "Latitude": 43.02379656818852,
+      "Longitude": -87.90665720775841,
+      "OffTime": "Dec 30, 1:02 a.m.",
+      "ETR": "Dec 30, 4:00 a.m.",
+      "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 29, 6:30 p.m.",
+      "LastUpdated": "Dec 30, 1:10 a.m.",
       "IsGlobal": false,
       "Slices": [
+        {
+          "AffectedCusts": 933,
+          "City": "milwaukee",
+          "CityCusts": 351440,
+          "County": "milwaukee",
+          "CountyCusts": 479506,
+          "Zip": "53204",
+          "ZipCusts": 17566,
+          "Region": "southeast wi",
+          "RegionCusts": 1075695
+        },
         {
           "AffectedCusts": 1,
           "City": "milwaukee",
           "CityCusts": 351440,
           "County": "milwaukee",
           "CountyCusts": 479506,
-          "Zip": "53212",
-          "ZipCusts": 17038,
+          "Zip": "53233",
+          "ZipCusts": 6760,
+          "Region": "southeast wi",
+          "RegionCusts": 1075695
+        },
+        {
+          "AffectedCusts": 2,
+          "City": "milwaukee",
+          "CityCusts": 351440,
+          "County": "milwaukee",
+          "CountyCusts": 479506,
+          "Zip": "53203",
+          "ZipCusts": 2371,
           "Region": "southeast wi",
           "RegionCusts": 1075695
         }
