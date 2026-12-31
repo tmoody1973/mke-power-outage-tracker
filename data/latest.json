@@ -1,4 +1,85 @@
 {
-  "captured_at": "2026-12-31T01:55:57+00:00",
-  "events": []
+  "captured_at": "2026-12-31T08:51:29+00:00",
+  "events": [
+    {
+      "Latitude": 42.68913602964237,
+      "Longitude": -87.84561507530688,
+      "OffTime": "Dec 31, 2:39 a.m.",
+      "ETR": "Dec 31, 5:30 a.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 31, 2:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 9,
+          "City": "racine",
+          "CityCusts": 59010,
+          "County": "racine",
+          "CountyCusts": 102967,
+          "Zip": "53406",
+          "ZipCusts": 14713,
+          "Region": "southeast wi",
+          "RegionCusts": 1075675
+        },
+        {
+          "AffectedCusts": 3,
+          "City": "mount pleasant",
+          "CityCusts": 5694,
+          "County": "racine",
+          "CountyCusts": 102967,
+          "Zip": "53406",
+          "ZipCusts": 14713,
+          "Region": "southeast wi",
+          "RegionCusts": 1075675
+        }
+      ]
+    },
+    {
+      "Latitude": 46.07055561574822,
+      "Longitude": -89.09995802478277,
+      "OffTime": "Dec 31, 1:03 a.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "On the way",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 31, 2:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "conover",
+          "CityCusts": 2094,
+          "County": "vilas",
+          "CountyCusts": 6287,
+          "Zip": "54519",
+          "ZipCusts": 2095,
+          "Region": "upper peninsula mi",
+          "RegionCusts": 41515
+        }
+      ]
+    },
+    {
+      "Latitude": 42.55518468221933,
+      "Longitude": -88.15821427329536,
+      "OffTime": "Dec 31, 2:03 a.m.",
+      "ETR": "Dec 31, 5:00 a.m.",
+      "CrewStatus": "On site",
+      "Cause": "Third-party damage",
+      "LastUpdated": "Dec 31, 2:50 a.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "silver lake",
+          "CityCusts": 1177,
+          "County": "kenosha",
+          "CountyCusts": 80508,
+          "Zip": "53170",
+          "ZipCusts": 1180,
+          "Region": "southeast wi",
+          "RegionCusts": 1075675
+        }
+      ]
+    }
+  ]
 }
