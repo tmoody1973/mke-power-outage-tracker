@@ -1,83 +1,49 @@
 {
-  "captured_at": "2026-12-31T08:51:29+00:00",
+  "captured_at": "2026-12-31T16:54:29+00:00",
   "events": [
     {
-      "Latitude": 42.68913602964237,
-      "Longitude": -87.84561507530688,
-      "OffTime": "Dec 31, 2:39 a.m.",
-      "ETR": "Dec 31, 5:30 a.m.",
+      "Latitude": 43.03925153288745,
+      "Longitude": -87.91436635325938,
+      "OffTime": "Dec 31, 10:25 a.m.",
+      "ETR": "Dec 31, 1:00 p.m.",
       "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 31, 2:50 a.m.",
+      "LastUpdated": "Dec 31, 10:50 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 9,
-          "City": "racine",
-          "CityCusts": 59010,
-          "County": "racine",
-          "CountyCusts": 102967,
-          "Zip": "53406",
-          "ZipCusts": 14713,
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351410,
+          "County": "milwaukee",
+          "CountyCusts": 479475,
+          "Zip": "53203",
+          "ZipCusts": 2371,
           "Region": "southeast wi",
-          "RegionCusts": 1075675
-        },
-        {
-          "AffectedCusts": 3,
-          "City": "mount pleasant",
-          "CityCusts": 5694,
-          "County": "racine",
-          "CountyCusts": 102967,
-          "Zip": "53406",
-          "ZipCusts": 14713,
-          "Region": "southeast wi",
-          "RegionCusts": 1075675
+          "RegionCusts": 1075686
         }
       ]
     },
     {
-      "Latitude": 46.07055561574822,
-      "Longitude": -89.09995802478277,
-      "OffTime": "Dec 31, 1:03 a.m.",
-      "ETR": "Not yet determined",
-      "CrewStatus": "On the way",
+      "Latitude": 42.55532359019508,
+      "Longitude": -88.1578362409258,
+      "OffTime": "Dec 31, 8:24 a.m.",
+      "ETR": "Dec 31, 11:00 a.m.",
+      "CrewStatus": "Assigned",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 31, 2:50 a.m.",
+      "LastUpdated": "Dec 31, 10:50 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "conover",
-          "CityCusts": 2094,
-          "County": "vilas",
-          "CountyCusts": 6287,
-          "Zip": "54519",
-          "ZipCusts": 2095,
-          "Region": "upper peninsula mi",
-          "RegionCusts": 41515
-        }
-      ]
-    },
-    {
-      "Latitude": 42.55518468221933,
-      "Longitude": -88.15821427329536,
-      "OffTime": "Dec 31, 2:03 a.m.",
-      "ETR": "Dec 31, 5:00 a.m.",
-      "CrewStatus": "On site",
-      "Cause": "Third-party damage",
-      "LastUpdated": "Dec 31, 2:50 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
+          "AffectedCusts": 2,
           "City": "silver lake",
           "CityCusts": 1177,
           "County": "kenosha",
-          "CountyCusts": 80508,
+          "CountyCusts": 80504,
           "Zip": "53170",
           "ZipCusts": 1180,
           "Region": "southeast wi",
-          "RegionCusts": 1075675
+          "RegionCusts": 1075686
         }
       ]
     }
