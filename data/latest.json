@@ -1,14 +1,14 @@
 {
-  "captured_at": "2027-01-01T02:59:08+00:00",
+  "captured_at": "2027-01-01T10:46:53+00:00",
   "events": [
     {
-      "Latitude": 43.065828499108726,
-      "Longitude": -87.92292297140102,
-      "OffTime": "Dec 31, 8:11 p.m.",
-      "ETR": "Dec 31, 11:00 p.m.",
-      "CrewStatus": "On site",
+      "Latitude": 43.07466568938959,
+      "Longitude": -87.9430105313316,
+      "OffTime": "Jan 1, 4:28 a.m.",
+      "ETR": "Jan 1, 7:30 a.m.",
+      "CrewStatus": "Awaiting Assignment",
       "Cause": "Not yet determined",
-      "LastUpdated": "Dec 31, 8:50 p.m.",
+      "LastUpdated": "Jan 1, 4:40 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
@@ -25,23 +25,23 @@
       ]
     },
     {
-      "Latitude": 42.741570942972004,
-      "Longitude": -87.79269889515191,
-      "OffTime": "Dec 31, 8:44 p.m.",
-      "ETR": "Dec 31, 11:30 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 31, 8:50 p.m.",
+      "Latitude": 43.0792612095367,
+      "Longitude": -87.96802655231609,
+      "OffTime": "Jan 1, 12:03 a.m.",
+      "ETR": "Jan 1, 5:00 a.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Third-party damage",
+      "LastUpdated": "Jan 1, 4:40 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 1,
-          "City": "racine",
-          "CityCusts": 59006,
-          "County": "racine",
-          "CountyCusts": 102977,
-          "Zip": "53404",
-          "ZipCusts": 7239,
+          "AffectedCusts": 62,
+          "City": "milwaukee",
+          "CityCusts": 351412,
+          "County": "milwaukee",
+          "CountyCusts": 479475,
+          "Zip": "53216",
+          "ZipCusts": 14757,
           "Region": "southeast wi",
           "RegionCusts": 1075688
         }
@@ -51,10 +51,10 @@
       "Latitude": 42.49941580564134,
       "Longitude": -87.90973679417533,
       "OffTime": "Dec 31, 8:35 p.m.",
-      "ETR": "Dec 31, 11:30 p.m.",
-      "CrewStatus": "Awaiting Assignment",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Dec 31, 8:50 p.m.",
+      "ETR": "Jan 1, 5:00 a.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Jan 1, 4:40 a.m.",
       "IsGlobal": false,
       "Slices": [
         {
