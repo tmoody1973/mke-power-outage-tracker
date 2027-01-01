@@ -1,72 +1,72 @@
 {
-  "captured_at": "2027-01-01T10:46:53+00:00",
+  "captured_at": "2027-01-01T18:39:23+00:00",
   "events": [
     {
-      "Latitude": 43.07466568938959,
-      "Longitude": -87.9430105313316,
-      "OffTime": "Jan 1, 4:28 a.m.",
-      "ETR": "Jan 1, 7:30 a.m.",
-      "CrewStatus": "Awaiting Assignment",
+      "Latitude": 42.58850342856809,
+      "Longitude": -87.87805994065207,
+      "OffTime": "Jan 1, 10:38 a.m.",
+      "ETR": "Jan 1, 1:30 p.m.",
+      "CrewStatus": "On site",
       "Cause": "Not yet determined",
-      "LastUpdated": "Jan 1, 4:40 a.m.",
+      "LastUpdated": "Jan 1, 12:30 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
           "AffectedCusts": 1,
-          "City": "milwaukee",
-          "CityCusts": 351412,
-          "County": "milwaukee",
-          "CountyCusts": 479475,
-          "Zip": "53206",
-          "ZipCusts": 10693,
-          "Region": "southeast wi",
-          "RegionCusts": 1075688
-        }
-      ]
-    },
-    {
-      "Latitude": 43.0792612095367,
-      "Longitude": -87.96802655231609,
-      "OffTime": "Jan 1, 12:03 a.m.",
-      "ETR": "Jan 1, 5:00 a.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Third-party damage",
-      "LastUpdated": "Jan 1, 4:40 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 62,
-          "City": "milwaukee",
-          "CityCusts": 351412,
-          "County": "milwaukee",
-          "CountyCusts": 479475,
-          "Zip": "53216",
-          "ZipCusts": 14757,
-          "Region": "southeast wi",
-          "RegionCusts": 1075688
-        }
-      ]
-    },
-    {
-      "Latitude": 42.49941580564134,
-      "Longitude": -87.90973679417533,
-      "OffTime": "Dec 31, 8:35 p.m.",
-      "ETR": "Jan 1, 5:00 a.m.",
-      "CrewStatus": "Assigned",
-      "Cause": "Underground cable problem",
-      "LastUpdated": "Jan 1, 4:40 a.m.",
-      "IsGlobal": false,
-      "Slices": [
-        {
-          "AffectedCusts": 1,
-          "City": "pleasant pr",
-          "CityCusts": 6389,
+          "City": "kenosha",
+          "CityCusts": 54311,
           "County": "kenosha",
-          "CountyCusts": 80504,
-          "Zip": "53158",
-          "ZipCusts": 9730,
+          "CountyCusts": 80499,
+          "Zip": "53144",
+          "ZipCusts": 14093,
           "Region": "southeast wi",
-          "RegionCusts": 1075688
+          "RegionCusts": 1075628
+        }
+      ]
+    },
+    {
+      "Latitude": 43.065828499108726,
+      "Longitude": -87.92292297140102,
+      "OffTime": "Jan 1, 12:03 p.m.",
+      "ETR": "Jan 1, 3:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Jan 1, 12:30 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 4,
+          "City": "milwaukee",
+          "CityCusts": 351383,
+          "County": "milwaukee",
+          "CountyCusts": 479443,
+          "Zip": "53206",
+          "ZipCusts": 10690,
+          "Region": "southeast wi",
+          "RegionCusts": 1075628
+        }
+      ]
+    },
+    {
+      "Latitude": 45.80111259375047,
+      "Longitude": -87.99878168053849,
+      "OffTime": "Jan 1, 11:21 a.m.",
+      "ETR": "Jan 1, 1:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Wildlife contact with equipment",
+      "LastUpdated": "Jan 1, 12:30 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 47,
+          "City": "quinnesec",
+          "CityCusts": 623,
+          "County": "dickinson",
+          "CountyCusts": 14109,
+          "Zip": "49876",
+          "ZipCusts": 622,
+          "Region": "upper peninsula mi",
+          "RegionCusts": 41514
         }
       ]
     }
