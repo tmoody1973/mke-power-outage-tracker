@@ -1,4 +1,74 @@
 {
-  "captured_at": "2026-12-31T22:25:51+00:00",
-  "events": []
+  "captured_at": "2027-01-01T02:59:08+00:00",
+  "events": [
+    {
+      "Latitude": 43.065828499108726,
+      "Longitude": -87.92292297140102,
+      "OffTime": "Dec 31, 8:11 p.m.",
+      "ETR": "Dec 31, 11:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 31, 8:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351412,
+          "County": "milwaukee",
+          "CountyCusts": 479475,
+          "Zip": "53206",
+          "ZipCusts": 10693,
+          "Region": "southeast wi",
+          "RegionCusts": 1075688
+        }
+      ]
+    },
+    {
+      "Latitude": 42.741570942972004,
+      "Longitude": -87.79269889515191,
+      "OffTime": "Dec 31, 8:44 p.m.",
+      "ETR": "Dec 31, 11:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 31, 8:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "racine",
+          "CityCusts": 59006,
+          "County": "racine",
+          "CountyCusts": 102977,
+          "Zip": "53404",
+          "ZipCusts": 7239,
+          "Region": "southeast wi",
+          "RegionCusts": 1075688
+        }
+      ]
+    },
+    {
+      "Latitude": 42.49941580564134,
+      "Longitude": -87.90973679417533,
+      "OffTime": "Dec 31, 8:35 p.m.",
+      "ETR": "Dec 31, 11:30 p.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Dec 31, 8:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "pleasant pr",
+          "CityCusts": 6389,
+          "County": "kenosha",
+          "CountyCusts": 80504,
+          "Zip": "53158",
+          "ZipCusts": 9730,
+          "Region": "southeast wi",
+          "RegionCusts": 1075688
+        }
+      ]
+    }
+  ]
 }
