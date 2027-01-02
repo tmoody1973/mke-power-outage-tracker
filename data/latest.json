@@ -1,4 +1,28 @@
 {
-  "captured_at": "2027-01-02T00:09:59+00:00",
-  "events": []
+  "captured_at": "2027-01-02T05:58:46+00:00",
+  "events": [
+    {
+      "Latitude": 43.13911071201857,
+      "Longitude": -88.01857698513012,
+      "OffTime": "Jan 1, 11:18 p.m.",
+      "ETR": "Jan 2, 2:00 a.m.",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Jan 1, 11:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351383,
+          "County": "milwaukee",
+          "CountyCusts": 479443,
+          "Zip": "53224",
+          "ZipCusts": 9494,
+          "Region": "southeast wi",
+          "RegionCusts": 1075628
+        }
+      ]
+    }
+  ]
 }
