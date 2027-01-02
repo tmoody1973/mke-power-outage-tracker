@@ -1,24 +1,139 @@
 {
-  "captured_at": "2027-01-02T13:09:45+00:00",
+  "captured_at": "2027-01-02T18:55:58+00:00",
   "events": [
+    {
+      "Latitude": 44.25595964187722,
+      "Longitude": -88.4521324962935,
+      "OffTime": "Jan 2, 12:15 p.m.",
+      "ETR": "Jan 2, 3:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Jan 2, 12:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "appleton",
+          "CityCusts": 63207,
+          "County": "outagamie",
+          "CountyCusts": 80549,
+          "Zip": "54914",
+          "ZipCusts": 16386,
+          "Region": "fox valley wi",
+          "RegionCusts": 143945
+        }
+      ]
+    },
+    {
+      "Latitude": 43.31600179702154,
+      "Longitude": -88.33830947238926,
+      "OffTime": "Jan 2, 12:15 p.m.",
+      "ETR": "Jan 2, 3:00 p.m.",
+      "CrewStatus": "Assigned",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Jan 2, 12:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 8,
+          "City": "hartford",
+          "CityCusts": 4256,
+          "County": "washington",
+          "CountyCusts": 61750,
+          "Zip": "53027",
+          "ZipCusts": 4262,
+          "Region": "southeast wi",
+          "RegionCusts": 1075628
+        }
+      ]
+    },
+    {
+      "Latitude": 43.18274362888201,
+      "Longitude": -89.04666099618495,
+      "OffTime": "Jan 2, 12:47 p.m.",
+      "ETR": "Not yet determined",
+      "CrewStatus": "Awaiting Assignment",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Jan 2, 12:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "marshall",
+          "CityCusts": 2698,
+          "County": "dane",
+          "CountyCusts": 3396,
+          "Zip": "53559",
+          "ZipCusts": 2700,
+          "Region": "southeast wi",
+          "RegionCusts": 1075628
+        }
+      ]
+    },
     {
       "Latitude": 43.05182326626697,
       "Longitude": -87.94128187366525,
       "OffTime": "Jan 2, 5:41 a.m.",
-      "ETR": "Jan 2, 8:30 a.m.",
-      "CrewStatus": "On the way",
-      "Cause": "Not yet determined",
-      "LastUpdated": "Jan 2, 7:00 a.m.",
+      "ETR": "Jan 2, 2:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Underground cable problem",
+      "LastUpdated": "Jan 2, 12:50 p.m.",
       "IsGlobal": false,
       "Slices": [
         {
-          "AffectedCusts": 20,
+          "AffectedCusts": 14,
           "City": "milwaukee",
           "CityCusts": 351383,
           "County": "milwaukee",
           "CountyCusts": 479443,
           "Zip": "53205",
           "ZipCusts": 4130,
+          "Region": "southeast wi",
+          "RegionCusts": 1075628
+        }
+      ]
+    },
+    {
+      "Latitude": 43.04539284803061,
+      "Longitude": -87.95180369787633,
+      "OffTime": "Jan 2, 12:26 p.m.",
+      "ETR": "Jan 2, 3:00 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Jan 2, 12:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351383,
+          "County": "milwaukee",
+          "CountyCusts": 479443,
+          "Zip": "53208",
+          "ZipCusts": 15390,
+          "Region": "southeast wi",
+          "RegionCusts": 1075628
+        }
+      ]
+    },
+    {
+      "Latitude": 43.084885975375634,
+      "Longitude": -88.02616774674885,
+      "OffTime": "Jan 2, 11:43 a.m.",
+      "ETR": "Jan 2, 2:30 p.m.",
+      "CrewStatus": "On site",
+      "Cause": "Not yet determined",
+      "LastUpdated": "Jan 2, 12:50 p.m.",
+      "IsGlobal": false,
+      "Slices": [
+        {
+          "AffectedCusts": 1,
+          "City": "milwaukee",
+          "CityCusts": 351383,
+          "County": "milwaukee",
+          "CountyCusts": 479443,
+          "Zip": "53222",
+          "ZipCusts": 13575,
           "Region": "southeast wi",
           "RegionCusts": 1075628
         }
